@@ -1,0 +1,3272 @@
+<?xml version="1.0"?>
+<!--
+경고! 이 파일의 내용을 편집하지 마십시오.
+이 파일을 XML 편집기로 편집하면 사용자화 및 마이그레이션 기능을 잃을 수 있습니다.
+사용자화 파일의 정보를 변경하려면 제품의 사용자 인터페이스 사용자화 대화상자를 사용하십시오.
+사용자 인터페이스 사용자화 대화상자에 액세스하려면 도구 메뉴>사용자화>인터페이스를 차례로 클릭하거나 명령행에 CUI를 입력하십시오.
+-->
+<CustSection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <FileVersion MajorVersion="0" MinorVersion="4" IncrementalVersion="1" UserVersion="1" />
+  <Header>
+    <CommonConfiguration>
+      <CommonItems>
+        <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+      </CommonItems>
+    </CommonConfiguration>
+    <WorkspaceRoot>
+      <WorkspaceConfigRoot />
+    </WorkspaceRoot>
+  </Header>
+  <MenuGroup Name="WILLOW">
+    <MacroGroup Name="WILLOWMacros">
+      <MenuMacro UID="MMU_0002">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0003">볼트  너트</Name>
+          <Command>^c^p(if (not c:wil_bolt-nut) (load "wil_bolt-nut"))(princ);wil_bolt-nut </Command>
+          <SmallImage Name="WIL_BOLT-NUT16.bmp" />
+          <LargeImage Name="WIL_BOLT-NUT16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0004">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0005">육각 머리볼트</Name>
+          <Command>^c^p(if (not c:wil_hex-b) (load "wil_hex-b"))(princ);wil_hex-b </Command>
+          <SmallImage Name="WIL_HEX-B16.bmp" />
+          <LargeImage Name="WIL_HEX-B16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0006">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0007">육각 렌치볼트</Name>
+          <Command>^c^p(if (not c:wil_wre-b) (load "wil_wre-b"))(princ);wil_wre-b </Command>
+          <SmallImage Name="WIL_WRE-B16.bmp" />
+          <LargeImage Name="WIL_WRE-B16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0008">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0009">접시 머리볼트</Name>
+          <Command>^c^p(if (not c:wil_flush) (load "wil_flush"))(princ);wil_flush </Command>
+          <SmallImage Name="WIL_FLUSH16.bmp" />
+          <LargeImage Name="WIL_FLUSH16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0010">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0011">둥근 렌치볼트</Name>
+          <Command>^c^p(if (not c:wil_rh-wre) (load "wil_rh-wre"))(princ);wil_rh-wre </Command>
+          <SmallImage Name="WIL_RH-WRE16.bmp" />
+          <LargeImage Name="WIL_RH-WRE16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0012">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0013">아이 볼트</Name>
+          <Command>^c^p(if (not c:wil_eye-b) (load "wil_eye-b"))(princ);wil_eye-b </Command>
+          <SmallImage Name="WIL_EYE-B16.bmp" />
+          <LargeImage Name="WIL_EYE-B16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0014">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0015">육각 렌치 멈춤나사"</Name>
+          <Command>^c^p(if (not c:wil_wre-sets) (load "wil_wre-sets"))(princ);wil_wre-sets </Command>
+          <SmallImage Name="WIL_WRE-SETS16.bmp" />
+          <LargeImage Name="WIL_WRE-SETS16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0016">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0017">육각 너트</Name>
+          <Command>^c^p(if (not c:wil_hex-n) (load "wil_hex-n"))(princ);wil_hex-n </Command>
+          <SmallImage Name="WIL_HEX-N16.bmp" />
+          <LargeImage Name="WIL_HEX-N16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0018">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0019">아이 너트</Name>
+          <Command>^c^p(if (not c:wil_eye-n) (load "wil_eye-n"))(princ);wil_eye-n </Command>
+          <SmallImage Name="WIL_EYE-N16.bmp" />
+          <LargeImage Name="WIL_EYE-N16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0020">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0021">스프링+평와셔</Name>
+          <Command>^c^p(if (not c:wil_sfwa) (load "wil_sfwa"))(princ);wil_sfwa </Command>
+          <SmallImage Name="WIL_SFWA16.bmp" />
+          <LargeImage Name="WIL_SFWA16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0022">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0023">스프링 와셔</Name>
+          <Command>^c^p(if (not c:wil_sp-w) (load "wil_sp-w"))(princ);wil_sp-w </Command>
+          <SmallImage Name="WIL_SP-W16.bmp" />
+          <LargeImage Name="WIL_SP-W16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0024">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0025">평 와셔</Name>
+          <Command>^c^p(if (not c:wil_fl-w) (load "wil_fl-w"))(princ);wil_fl-w </Command>
+          <SmallImage Name="WIL_FL-W16.bmp" />
+          <LargeImage Name="WIL_FL-W16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0026">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0028">C형 축용</Name>
+          <Command>^c^p(if (not c:wil_ct-srs) (load "wil_ct-srs"))(princ);wil_ct-srs </Command>
+          <SmallImage Name="WIL_CT-SRS16.bmp" />
+          <LargeImage Name="WIL_CT-SRS16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0028">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0030">C형 구멍용</Name>
+          <Command>^c^p(if (not c:wil_ct-srh) (load "wil_ct-srh"))(princ);wil_ct-srh </Command>
+          <SmallImage Name="WIL_CT-SRH16.bmp" />
+          <LargeImage Name="WIL_CT-SRH16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0030">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0032">E형 축용</Name>
+          <Command>^c^p(if (not c:wil_et-sr) (load "wil_et-sr"))(princ);wil_et-sr </Command>
+          <SmallImage Name="WIL_ET-SR16.bmp" />
+          <LargeImage Name="WIL_ET-SR16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0032">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0034">평행 핀</Name>
+          <Command>^c^p(if (not c:wil_pa-pin) (load "wil_pa-pin"))(princ);wil_pa-pin </Command>
+          <SmallImage Name="WIL_PA-PIN16.bmp" />
+          <LargeImage Name="WIL_PA-PIN16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0034">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0037">앵글 형강</Name>
+          <Command>^c^p(if (not c:wil_angle) (load "wil_angle"))(princ);wil_angle </Command>
+          <SmallImage Name="WIL_ANGLE16.bmp" />
+          <LargeImage Name="WIL_ANGLE16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0036">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0039">채널 형강</Name>
+          <Command>^c^p(if (not c:wil_channel) (load "wil_channel"))(princ);wil_channel </Command>
+          <SmallImage Name="WIL_CHANNEL16.bmp" />
+          <LargeImage Name="WIL_CHANNEL16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0038">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0041">I 형강</Name>
+          <Command>^c^p(if (not c:wil_ibeam) (load "wil_ibeam"))(princ);wil_ibeam </Command>
+          <SmallImage Name="WIL_IBEAM16.bmp" />
+          <LargeImage Name="WIL_IBEAM16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0040">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0043">H 형강</Name>
+          <Command>^c^p(if (not c:wil_hbeam) (load "wil_hbeam"))(princ);wil_hbeam </Command>
+          <SmallImage Name="WIL_HBEAM16.bmp" />
+          <LargeImage Name="WIL_HBEAM16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0042">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0045">각 형강</Name>
+          <Command>^c^p(if (not c:wil_sqpp) (load "wil_sqpp"))(princ);wil_sqpp </Command>
+          <SmallImage Name="WIL_SQPP16.bmp" />
+          <LargeImage Name="WIL_SQPP16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0044">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0047">프로 파일</Name>
+          <Command>^c^p(if (not c:wil_profile) (load "wil_profile"))(princ);wil_profile </Command>
+          <SmallImage Name="WIL_PROFILE16.bmp" />
+          <LargeImage Name="WIL_PROFILE16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0046">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0050">깊은홈 볼베어링</Name>
+          <Command>^c^p(if (not c:wil_b-br) (load "wil_b-br"))(princ);wil_b-br </Command>
+          <SmallImage Name="WIL_B-BR16.bmp" />
+          <LargeImage Name="WIL_B-BR16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0048">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0052">DU형 BUSH</Name>
+          <Command>^c^p(if (not c:wil_dubush-du) (load "wil_dubush-du"))(princ);wil_dubush-du </Command>
+          <SmallImage Name="WIL_DUBUSH-DU16.BMP" />
+          <LargeImage Name="WIL_DUBUSH-DU16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0050">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0054">DUF형 BUSH</Name>
+          <Command>^c^p(if (not c:wil_dubush-duf) (load "wil_dubush-duf"))(princ);wil_dubush-duf </Command>
+          <SmallImage Name="WIL_DUBUSH-DUF16.bmp" />
+          <LargeImage Name="WIL_DUBUSH-DUF16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0052">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0057">압축 스프링</Name>
+          <Command>^c^p(if (not c:wil_spring-c) (load "wil_spring-c"))(princ);wil_spring-c </Command>
+          <SmallImage Name="WIL_SPRING-C16.BMP" />
+          <LargeImage Name="WIL_SPRING-C16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0054">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0059">인장 스프링</Name>
+          <Command>^c^p(if (not c:wil_spring-e) (load "wil_spring-e"))(princ);wil_spring-e </Command>
+          <SmallImage Name="WIL_SPRING-E16.bmp" />
+          <LargeImage Name="WIL_SPRING-E16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0056">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0062">롤러 체인용 스프로킷</Name>
+          <Command>^c^p(if (not c:wil_sprocket) (load "wil_sprocket"))(princ);wil_sprocket </Command>
+          <SmallImage Name="WIL_SPROCKET16.bmp" />
+          <LargeImage Name="WIL_SPROCKET16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0058">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0065">미터 탭</Name>
+          <Command>^c^p(if (not c:wil_me-tap) (load "wil_me-tap"))(princ);wil_me-tap </Command>
+          <SmallImage Name="WIL_ME-TAP16.bmp" />
+          <LargeImage Name="WIL_ME-TAP16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0060">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0067">파이프 탭</Name>
+          <Command>^c^p(if (not c:wil_pi-tap) (load "wil_pi-tap"))(princ);wil_pi-tap </Command>
+          <SmallImage Name="WIL_PI-TAP16.bmp" />
+          <LargeImage Name="WIL_PI-TAP16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0062">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0069">드릴</Name>
+          <Command>^c^p(if (not c:wil_drill) (load "wil_drill"))(princ);wil_drill </Command>
+          <SmallImage Name="WIL_DRILL16.bmp" />
+          <LargeImage Name="WIL_DRILL16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0064">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0071">카운터 보우</Name>
+          <Command>^c^p(if (not c:wil_co-bore) (load "wil_co-bore"))(princ);wil_co-bore </Command>
+          <SmallImage Name="WIL_CO-BORE16.bmp" />
+          <LargeImage Name="WIL_CO-BORE16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0066">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0073">카운터 씽킹</Name>
+          <Command>^c^p(if (not c:wil_co-sink) (load "wil_co-sink"))(princ);wil_co-sink </Command>
+          <SmallImage Name="WIL_CO-SINK16.bmp" />
+          <LargeImage Name="WIL_CO-SINK16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0068">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0075">중심선 그리기</Name>
+          <Command>^c^p(if (not c:wil_centerline) (load "wil_centerline"))(princ);wil_centerline </Command>
+          <SmallImage Name="WIL_CENTERLINE16.bmp" />
+          <LargeImage Name="WIL_CENTERLINE16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0070">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0077">Washer  Collar</Name>
+          <Command>^c^p(if (not c:wil_washer) (load "wil_washer"))(princ);wil_washer </Command>
+          <SmallImage Name="WIL_WASHER16.bmp" />
+          <LargeImage Name="WIL_WASHER16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0072">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0079">Slot</Name>
+          <Command>^c^p(if (not c:wil_slot) (load "wil_slot"))(princ);wil_slot </Command>
+          <SmallImage Name="WIL_SLOT16.bmp" />
+          <LargeImage Name="WIL_SLOT16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0074">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0081">Shaft 절단 표시</Name>
+          <Command>^c^p(if (not c:wil_shaft-ct) (load "wil_shaft-ct"))(princ);wil_shaft-ct </Command>
+          <SmallImage Name="Wil_Shaft-ct16.bmp" />
+          <LargeImage Name="Wil_Shaft-ct16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0076">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0083">두원의 접선 그리기</Name>
+          <Command>^c^p(if (not c:wil_tangent-l) (load "wil_tangent-l"))(princ);wil_tangent-l </Command>
+          <SmallImage Name="Wil_Tangent-l16.BMP" />
+          <LargeImage Name="Wil_Tangent-l16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0078">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0085">구름형 수정 기호</Name>
+          <Command>^c^p(if (not c:wil_revcloud) (load "wil_revcloud"))(princ);wil_revcloud </Command>
+          <SmallImage Name="Wil_RevCloud16.BMP" />
+          <LargeImage Name="Wil_RevCloud16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0080">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0087">용접 표시</Name>
+          <Command>^c^p(if (not c:wil_weldmark) (load "wil_weldmark"))(princ);wil_weldmark </Command>
+          <SmallImage Name="Wil_WELDMARK16.BMP" />
+          <LargeImage Name="Wil_WELDMARK16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0082">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0089">양단 OFFSET</Name>
+          <Command>^c^p(if (not c:wil_BothSide-Offset) (load "wil_BothSide-Offset"))(princ);wil_BothSide-Offset </Command>
+          <SmallImage Name="WIL_BOTHSIDE-OFFSET16.BMP" />
+          <LargeImage Name="WIL_BOTHSIDE-OFFSET16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0084">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0091">등간격 나누기</Name>
+          <Command>^c^p(if (not c:wil_equal-interval) (load "wil_equal-interval"))(princ);wil_equal-interval </Command>
+          <SmallImage Name="WIL_EQUAL-INTERVAL16.BMP" />
+          <LargeImage Name="WIL_EQUAL-INTERVAL16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0086">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0093">외곽 테두리 그리기</Name>
+          <Command>^c^p(if (not c:wil_boundary) (load "wil_boundary"))(princ);wil_boundary </Command>
+          <SmallImage Name="WIL_BOUNDARY16.BMP" />
+          <LargeImage Name="WIL_BOUNDARY16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0088">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0095">CrossLine 그리기 - 2점</Name>
+          <Command>^c^p(if (not c:wil_crossline2p) (load "wil_crossline"))(princ);wil_crossline2p </Command>
+          <SmallImage Name="WIL_CROSSLINE16.BMP" />
+          <LargeImage Name="WIL_CROSSLINE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0090">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0097">CrossLine 그리기 - 선택</Name>
+          <Command>^c^p(if (not c:wil_crosslineent) (load "wil_crossline"))(princ);wil_crosslineent </Command>
+          <SmallImage Name="WIL_CROSSLINE16.BMP" />
+          <LargeImage Name="WIL_CROSSLINE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0092">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0099">문자 복사</Name>
+          <Command>^c^p(if (not c:wil_textcopy) (load "wil_textcopy"))(princ);wil_textcopy </Command>
+          <SmallImage Name="WIL_TEXTCOPY16.BMP" />
+          <LargeImage Name="WIL_TEXTCOPY16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0094">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0101">블록 복사</Name>
+          <Command>^c^p(if (not c:wil_blockcopy) (load "wil_blockcopy"))(princ);wil_blockcopy </Command>
+          <SmallImage Name="WIL_BLOCKCOPY16.BMP" />
+          <LargeImage Name="WIL_BLOCKCOPY16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0096">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0104">Dimscale Box - Form 선택</Name>
+          <Command>^c^p(if (not c:wil_dimscaleboxA) (load "wil_dimscalebox"))(princ);wil_dimscaleboxA </Command>
+          <SmallImage Name="WIL_DIMSCALEBOXA16.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOXA16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0098">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0106">Dimscale Box - 직사각형 작도</Name>
+          <Command>^c^p(if (not c:wil_dimscaleboxB) (load "wil_dimscalebox"))(princ);wil_dimscaleboxB </Command>
+          <SmallImage Name="WIL_DIMSCALEBOXB16.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOXB16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0100">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0108">Dimscale Box 설정</Name>
+          <Command>^c^p(if (not c:wil_dimscaleboxcon) (load "wil_dimscalebox"))(princ);wil_dimscaleboxcon </Command>
+          <SmallImage Name="WIL_DIMSCALEBOXDCL16.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOXDCL16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0102">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0110">선형 치수</Name>
+          <Command>^c^p(if (not c:wdimlinear) (load "wil_dimscaleboxsc"))(princ);wdimlinear </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX116.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX116.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0104">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0112">정렬 치수</Name>
+          <Command>^c^p(if (not c:wdimaligned) (load "wil_dimscaleboxsc"))(princ);wdimaligned </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX216.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX216.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0106">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0114">반지름 치수</Name>
+          <Command>^c^p(if (not c:wDIMRADIUS) (load "wil_dimscaleboxsc"))(princ);wDIMRADIUS </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX316.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX316.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0108">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0116">지름 치수</Name>
+          <Command>^c^p(if (not c:wDIMDIAMETER) (load "wil_dimscaleboxsc"))(princ);wDIMDIAMETER </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX416.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX416.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0110">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0118">각도 치수</Name>
+          <Command>^c^p(if (not c:wDIMANGULAR) (load "wil_dimscaleboxsc"))(princ);wDIMANGULAR </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX516.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX516.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0112">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0120">지시선 치수</Name>
+          <Command>^c^p(if (not c:wleader) (load "wil_dimscaleboxsc"))(princ);wleader </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX616.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX616.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0114">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0122">업데이트</Name>
+          <Command>^c^p(if (not c:wupdate) (load "wil_dimscaleboxsc"))(princ);wupdate </Command>
+          <SmallImage Name="WIL_DIMSCALEBOX716.BMP" />
+          <LargeImage Name="WIL_DIMSCALEBOX716.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0116">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0124">도면 위치 정렬</Name>
+          <Command>^c^p(if (not c:wil_dwg-align) (load "wil_dwg-align"))(princ);wil_dwg-align </Command>
+          <SmallImage Name="WIL_DWG-ALIGN16.BMP" />
+          <LargeImage Name="WIL_DWG-ALIGN16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0118">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0126">도면 위치 정렬 설정</Name>
+          <Command>^c^p(if (not c:wil_dwg-aligncon) (load "wil_dwg-align"))(princ);wil_dwg-aligncon </Command>
+          <SmallImage Name="WIL_DWG-ALIGNDCL16.BMP" />
+          <LargeImage Name="WIL_DWG-ALIGNDCL16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0120">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0128">다듬질 기호</Name>
+          <Command>^c^p(if (not c:wil_finishmark) (load "wil_finishmark"))(princ);wil_finishmark </Command>
+          <SmallImage Name="WIL_FINISHMARK16.bmp" />
+          <LargeImage Name="WIL_FINISHMARK16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0122">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0130">형상 공차</Name>
+          <Command>^c^p(if (not c:wil_geo-tol) (load "wil_geo-tol"))(princ);wil_geo-tol </Command>
+          <SmallImage Name="WIL_GEO-TOL16.bmp" />
+          <LargeImage Name="WIL_GEO-TOL16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0124">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0132">끼워맞춤 공차</Name>
+          <Command>^c^p(if (not c:wil_fit-tol) (load "wil_fit-tol"))(princ);wil_fit-tol </Command>
+          <SmallImage Name="WIL_FIT-TOL16.bmp" />
+          <LargeImage Name="WIL_FIT-TOL16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0126">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0134">치수 공차</Name>
+          <Command>^c^p(if (not c:wil_dim-tol) (load "wil_dim-tol"))(princ);wil_dim-tol </Command>
+          <SmallImage Name="WIL_DIM-TOL16.bmp" />
+          <LargeImage Name="WIL_DIM-TOL16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0128">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0136">지시선</Name>
+          <Command>^c^p(if (not c:wil_leader) (load "wil_leader"))(princ);wil_leader </Command>
+          <SmallImage Name="WIL_LEADER16.bmp" />
+          <LargeImage Name="WIL_LEADER16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0130">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0138">치수 화살표 변경</Name>
+          <Command>^c^p(if (not c:wil_dim-arrow) (load "wil_dim-arrow"))(princ);wil_dim-arrow </Command>
+          <SmallImage Name="WIL_DIM-ARROW16.bmp" />
+          <LargeImage Name="WIL_DIM-ARROW16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0132">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0140">Ø 삽입</Name>
+          <Command>^c^p(if (not c:wil_add-pi) (load "wil_add-pi"))(princ);wil_add-pi </Command>
+          <SmallImage Name="WIL_ADD-PI16.BMP" />
+          <LargeImage Name="WIL_ADD-PI16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0134">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0142">Ø 삭제</Name>
+          <Command>^c^p(if (not c:wil_del-pi) (load "wil_add-pi"))(princ);wil_del-pi </Command>
+          <SmallImage Name="WIL_DEL-PI16.BMP" />
+          <LargeImage Name="WIL_DEL-PI16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0136">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0144">외각 치수 넣기</Name>
+          <Command>^c^p(if (not c:wil_outsidesize) (load "wil_outsidesize"))(princ);wil_outsidesize </Command>
+          <SmallImage Name="WIL_OUTSIDESIZE16.BMP" />
+          <LargeImage Name="WIL_OUTSIDESIZE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0138">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0146">외각 치수 넣기 설정</Name>
+          <Command>^c^p(if (not c:wil_outsidesizecon) (load "wil_outsidesize"))(princ);wil_outsidesizecon </Command>
+          <SmallImage Name="WIL_OUTSIDESIZEDCL16.BMP" />
+          <LargeImage Name="WIL_OUTSIDESIZEDCL16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0140">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0148">현재 날짜 변경</Name>
+          <Command>^c^p(if (not c:wil_today) (load "wil_today"))(princ);wil_today </Command>
+          <SmallImage Name="WIL_TODAY16.BMP" />
+          <LargeImage Name="WIL_TODAY16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0142">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0150">현재 날짜 변경 설정</Name>
+          <Command>^c^p(if (not c:wil_todaycon) (load "wil_today"))(princ);wil_todaycon </Command>
+          <SmallImage Name="WIL_TODAYDCL16.BMP" />
+          <LargeImage Name="WIL_TODAYDCL16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0144">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0153">신속 인쇄</Name>
+          <Command>^c^p(if (not c:wil_quick-plot) (load "wil_quick-plot"))(princ);wil_quick-plot </Command>
+          <SmallImage Name="WIL_QUICK-PLOT16.BMP" />
+          <LargeImage Name="WIL_QUICK-PLOT16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0146">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0155">신속 인쇄 - PDF</Name>
+          <Command>^c^p(if (not c:wil_quick-pdfplot) (load "wil_quick-pdfplot"))(princ);wil_quick-pdfplot </Command>
+          <SmallImage Name="WIL_QUICK-PDFPLOT16.BMP" />
+          <LargeImage Name="WIL_QUICK-PDFPLOT16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0148">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0157">신속 WBLOCK</Name>
+          <Command>^c^p(if (not c:wil_wblock) (load "wil_wblock"))(princ);wil_wblock </Command>
+          <SmallImage Name="WIL_WBLOCK16.BMP" />
+          <LargeImage Name="WIL_WBLOCK16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0150">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0159">도면 합치기</Name>
+          <Command>^c^p(if (not c:wil_dwg-combine) (load "wil_dwg-combine"))(princ);wil_dwg-combine </Command>
+          <SmallImage Name="WIL_DWG-COMBINE16.BMP" />
+          <LargeImage Name="WIL_DWG-COMBINE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0152">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0161">수량 수정</Name>
+          <Command>^c^p(if (not c:wil_cal-qty) (load "wil_cal-qty"))(princ);wil_cal-qty </Command>
+          <SmallImage Name="WIL_CAL-QTY16.BMP" />
+          <LargeImage Name="WIL_CAL-QTY16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0154">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0163">Part List 작성</Name>
+          <Command>^c^p(if (not c:wil_partlist) (load "wil_partlist"))(princ);wil_partlist </Command>
+          <SmallImage Name="WIL_PARTLIST16.BMP" />
+          <LargeImage Name="WIL_PARTLIST16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0156">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0166">문자 편집</Name>
+          <Command>^c^p(if (not c:wil_ddedit) (load "wil_ddedit"))(princ);wil_ddedit </Command>
+          <SmallImage Name="WIL_DDEDIT16.bmp" />
+          <LargeImage Name="WIL_DDEDIT16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0158">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0168">신속 선택</Name>
+          <Command>^c^p(if (not c:wil_quick-select) (load "wil_quick-select"))(princ);wil_quick-select </Command>
+          <SmallImage Name="WIL_QUICK-SELECT16.BMP" />
+          <LargeImage Name="WIL_QUICK-SELECT16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0160">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0170">제자리 BLOCK 만들기 - 좌측 하단</Name>
+          <Command>^c^p(if (not c:wil_ma-blockB) (load "wil_ma-block"))(princ);wil_ma-blockB </Command>
+          <SmallImage Name="WIL_MA-BLOCKB16.BMP" />
+          <LargeImage Name="WIL_MA-BLOCKB16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0162">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0172">제자리 BLOCK 만들기 - 사용자 지정</Name>
+          <Command>^c^p(if (not c:wil_ma-blockA) (load "wil_ma-block"))(princ);wil_ma-blockA </Command>
+          <SmallImage Name="WIL_MA-BLOCKA16.BMP" />
+          <LargeImage Name="WIL_MA-BLOCKA16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0164">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0174">제자리 BLOCK 만들기 설정</Name>
+          <Command>^c^p(if (not c:wil_ma-blockcon) (load "wil_ma-block"))(princ);wil_ma-blockcon </Command>
+          <SmallImage Name="WIL_MA-BLOCKDCL16.BMP" />
+          <LargeImage Name="WIL_MA-BLOCKDCL16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0166">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0176">숫자 증가</Name>
+          <Command>^c^p(if (not c:wil_inc-num) (load "wil_inc-num"))(princ);wil_inc-num </Command>
+          <SmallImage Name="WIL_INC-NUM16.BMP" />
+          <LargeImage Name="WIL_INC-NUM16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0168">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0178">Layer 변경</Name>
+          <Command>^c^p(if (not c:wil_layer-change) (load "wil_layer-change"))(princ);wil_layer-change </Command>
+          <SmallImage Name="WIL_LAYER-CHANGE16.BMP" />
+          <LargeImage Name="WIL_LAYER-CHANGE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0170">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0180">색상 변경</Name>
+          <Command>^c^p(if (not c:wil_color-change) (load "wil_color-change"))(princ);wil_color-change </Command>
+          <SmallImage Name="WIL_COLOR-CHANGE16.BMP" />
+          <LargeImage Name="WIL_COLOR-CHANGE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0172">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0182">Z축 0값 만들기</Name>
+          <Command>^c^p(if (not c:wil_3d2d) (load "wil_3d2d"))(princ);wil_3d2d </Command>
+          <SmallImage Name="WIL_3D2D16.BMP" />
+          <LargeImage Name="WIL_3D2D16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0174">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0184">칫수만 삭제</Name>
+          <Command>^c^p(if (not c:wil_dim-erase) (load "wil_dim-erase"))(princ);wil_dim-erase </Command>
+          <SmallImage Name="WIL_DIM-ERASE16.BMP" />
+          <LargeImage Name="WIL_DIM-ERASE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0176">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0186">Block명 변경</Name>
+          <Command>^c^p(if (not c:wil_renameblock) (load "wil_renameblock"))(princ);wil_renameblock </Command>
+          <SmallImage Name="WIL_RENAMEBLOCK16.BMP" />
+          <LargeImage Name="WIL_RENAMEBLOCK16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0178">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0188">배열 복사</Name>
+          <Command>^c^p(if (not c:wil_arraycopy) (load "wil_arraycopy"))(princ);wil_arraycopy </Command>
+          <SmallImage Name="WIL_ARRAYCOPY16.BMP" />
+          <LargeImage Name="WIL_ARRAYCOPY16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0180">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0190">Circle 크기 변경</Name>
+          <Command>^c^p(if (not c:wil_circlechange) (load "wil_circlechange"))(princ);wil_circlechange </Command>
+          <SmallImage Name="WIL_CIRCLECHANGE16.BMP" />
+          <LargeImage Name="WIL_CIRCLECHANGE16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0182">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0193">중량 계산기</Name>
+          <Command>^c^p(if (not c:wil_weight) (load "wil_weight"))(princ);wil_weight </Command>
+          <SmallImage Name="WIL_WEIGHT16.BMP" />
+          <LargeImage Name="WIL_WEIGHT16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0184">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0195">Config</Name>
+          <Command>^C^Cwil_lineconfig </Command>
+          <SmallImage Name="WIL_CFG16.bmp" />
+          <LargeImage Name="WIL_CFG16.bmp" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0186">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0197">단축키 설정</Name>
+          <Command>^c^p(if (not c:wil_shortcut) (load "wil_shortcut"))(princ);wil_shortcut </Command>
+          <SmallImage Name="WIL_SHORTCUT16.BMP" />
+          <LargeImage Name="WIL_DWG-WIL_SHORTCUT16.BMP" />
+        </Macro>
+      </MenuMacro>
+      <MenuMacro UID="MMU_0188">
+        <Macro type="Any">
+          <Revision MajorVersion="16" MinorVersion="2" UserVersion="1" />
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0199">Update 이력</Name>
+          <Command>^c^p(if (not c:wil_history) (load "wil_history"))(princ);wil_history </Command>
+          <SmallImage Name="WIL_HISTORY16.BMP" />
+          <LargeImage Name="WIL_DWG-WIL_HISTORY16.BMP" />
+        </Macro>
+      </MenuMacro>
+    </MacroGroup>
+    <MenuRoot>
+      <AcceleratorRoot />
+      <OverrideRoot />
+      <MouseButtonRoot />
+      <DigitizerButtonRoot />
+      <PopMenuRoot>
+        <PopMenu hasDiesel="false" UID="PMU_0002">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>POP1</Alias>
+          <Name xlate="true" UID="XLS_0001">Willow</Name>
+          <PopMenuRef pUID="PMU_0004" UID="PMRU_0001">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0016">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0006" UID="PMRU_0002">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0022">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0008" UID="PMRU_0003">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0029">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0010" UID="PMRU_0004">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0033">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0012" UID="PMRU_0005">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0036">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0014" UID="PMRU_0006">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0038">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0016" UID="PMRU_0007">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0060">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0018" UID="PMRU_0008">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0090">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0020" UID="PMRU_0009">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0099">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0022" UID="PMRU_0010">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0117">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuRef pUID="PMU_0024" UID="PMRU_0011">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuRef>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0119">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0120">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0196" xlate="true">Config</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0184" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0121">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0198" xlate="true">단축키 설정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0186" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0122">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0200" xlate="true">Update 이력</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0188" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0004">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0002">볼트 &amp;&amp; 너트 류</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0001">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0004" xlate="true">볼트 &amp;&amp; 너트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0002" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0002">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0003">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0006" xlate="true">육각 머리볼트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0004" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0004">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0008" xlate="true">육각 렌치볼트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0006" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0005">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0010" xlate="true">접시 머리볼트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0008" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0006">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0012" xlate="true">둥근 렌치볼트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0010" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0007">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0014" xlate="true">아이 볼트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0012" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0008">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0016" xlate="true">육각 렌치 멈춤나사"</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0014" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0009">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0010">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0018" xlate="true">육각 너트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0016" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0011">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0020" xlate="true">아이 너트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0018" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0012">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0013">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0022" xlate="true">스프링+평와셔</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0020" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0014">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0024" xlate="true">스프링 와셔</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0022" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0015">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0026" xlate="true">평 와셔</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0024" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0006">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0027">스냅링 &amp;&amp; 핀 류</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0017">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0029" xlate="true">C형 축용</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0026" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0018">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0031" xlate="true">C형 구멍용</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0028" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0019">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0033" xlate="true">E형 축용</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0030" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0020">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0021">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0035" xlate="true">평행 핀</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0032" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0008">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0036">형강 류</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0023">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0038" xlate="true">앵글 형강</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0034" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0024">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0040" xlate="true">채널 형강</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0036" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0025">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0042" xlate="true">I 형강</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0038" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0026">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0044" xlate="true">H 형강</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0040" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0027">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0046" xlate="true">각 형강</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0042" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0028">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0048" xlate="true">프로 파일</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0044" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0010">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0049">베어링 류</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0030">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0051" xlate="true">깊은홈 볼베어링</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0046" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0031">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0053" xlate="true">DU형 BUSH</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0048" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0032">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0055" xlate="true">DUF형 BUSH</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0050" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0012">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0056">스프링 류</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0034">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0058" xlate="true">압축 스프링</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0052" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0035">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0060" xlate="true">인장 스프링</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0054" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0014">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0061">기어 &amp;&amp; 풀리 류</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0037">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0063" xlate="true">롤러 체인용 스프로킷</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0056" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0016">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0064">작도 유틸리티</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0039">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0066" xlate="true">미터 탭</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0058" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0040">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0068" xlate="true">파이프 탭</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0060" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0041">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0070" xlate="true">드릴</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0062" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0042">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0072" xlate="true">카운터 보우</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0064" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0043">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0074" xlate="true">카운터 씽킹</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0066" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0044">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0045">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0076" xlate="true">중심선 그리기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0068" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0046">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0078" xlate="true">Washer &amp;&amp; Collar</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0070" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0047">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0080" xlate="true">Slot</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0072" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0048">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0082" xlate="true">Shaft 절단 표시</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0074" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0049">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0084" xlate="true">두원의 접선 그리기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0076" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0050">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0086" xlate="true">구름형 수정 기호</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0078" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0051">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0088" xlate="true">용접 표시</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0080" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0052">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0053">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0090" xlate="true">양단 OFFSET</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0082" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0054">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0092" xlate="true">등간격 나누기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0084" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0055">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0094" xlate="true">외곽 테두리 그리기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0086" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0056">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0096" xlate="true">CrossLine 그리기 - 2점</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0088" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0057">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0098" xlate="true">CrossLine 그리기 - 선택</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0090" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0058">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0100" xlate="true">문자 복사</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0092" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0059">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0102" xlate="true">블록 복사</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0094" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0018">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0103">치수 유틸리티</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0061">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0105" xlate="true">Dimscale Box - Form 선택</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0096" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0062">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0107" xlate="true">Dimscale Box - 직사각형 작도</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0098" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0063">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0109" xlate="true">Dimscale Box 설정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0100" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0064">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0111" xlate="true">선형 치수</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0102" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0065">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0113" xlate="true">정렬 치수</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0104" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0066">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0115" xlate="true">반지름 치수</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0106" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0067">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0117" xlate="true">지름 치수</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0108" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0068">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0119" xlate="true">각도 치수</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0110" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0069">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0121" xlate="true">지시선 치수</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0112" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0070">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0123" xlate="true">업데이트</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0114" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0071">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0072">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0125" xlate="true">도면 위치 정렬</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0116" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0073">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0127" xlate="true">도면 위치 정렬 설정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0118" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0074">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0075">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0129" xlate="true">다듬질 기호</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0120" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0076">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0131" xlate="true">형상 공차</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0122" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0077">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0133" xlate="true">끼워맞춤 공차</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0124" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0078">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0135" xlate="true">치수 공차</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0126" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0079">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0137" xlate="true">지시선</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0128" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0080">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0139" xlate="true">치수 화살표 변경</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0130" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0081">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0082">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0141" xlate="true">Ø 삽입</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0132" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0083">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0143" xlate="true">Ø 삭제</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0134" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0084">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0085">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0145" xlate="true">외각 치수 넣기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0136" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0086">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0147" xlate="true">외각 치수 넣기 설정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0138" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0087">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0088">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0149" xlate="true">현재 날짜 변경</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0140" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0089">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0151" xlate="true">현재 날짜 변경 설정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0142" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0020">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0152">출력 유틸리티</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0091">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0154" xlate="true">신속 인쇄</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0144" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0092">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0156" xlate="true">신속 인쇄 - PDF</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0146" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0093">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0094">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0158" xlate="true">신속 WBLOCK</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0148" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0095">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0160" xlate="true">도면 합치기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0150" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0096">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0097">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0162" xlate="true">수량 수정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0152" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0098">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0164" xlate="true">Part List 작성</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0154" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0022">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0165">수정 유틸리티</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0100">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0167" xlate="true">문자 편집</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0156" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0101">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0102">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0169" xlate="true">신속 선택</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0158" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0103">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0104">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0171" xlate="true">제자리 BLOCK 만들기 - 좌측 하단</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0160" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0105">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0173" xlate="true">제자리 BLOCK 만들기 - 사용자 지정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0162" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0106">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0175" xlate="true">제자리 BLOCK 만들기 설정</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0164" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0107">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0108">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0177" xlate="true">숫자 증가</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0166" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="true" hasDiesel="false" UID="PMIU_0109">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0110">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0179" xlate="true">Layer 변경</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0168" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0111">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0181" xlate="true">색상 변경</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0170" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0112">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0183" xlate="true">Z축 0값 만들기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0172" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0113">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0185" xlate="true">칫수만 삭제</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0174" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0114">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0187" xlate="true">Block명 변경</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0176" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0115">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0189" xlate="true">배열 복사</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0178" />
+            </MenuItem>
+          </PopMenuItem>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0116">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0191" xlate="true">Circle 크기 변경</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0180" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+        <PopMenu hasDiesel="false" UID="PMU_0024">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Name xlate="true" UID="XLS_0192">기타 유틸리티</Name>
+          <PopMenuItem IsSeparator="false" hasDiesel="false" UID="PMIU_0118">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <NameRef UID="XLS_0194" xlate="true">중량 계산기</NameRef>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0182" />
+            </MenuItem>
+          </PopMenuItem>
+        </PopMenu>
+      </PopMenuRoot>
+      <ToolbarRoot>
+        <Toolbar ToolbarOrient="bottom" ToolbarVisible="show" xval="0" yval="0" rows="49" UID="TBU_0002">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>Willow</Alias>
+          <Name xlate="true" UID="XLS_0201">WILLOW</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0001">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0202">볼트 &amp; 너트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0002" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0002">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0203">육각 머리볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0004" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0003">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0204">육각 렌치볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0006" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0004">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0205">접시 머리볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0008" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0005">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0206">둥근 렌치볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0010" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0006">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0207">아이 볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0012" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0007">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0208">육각 렌치 멈춤나사</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0014" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0008">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0209">육각 너트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0016" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0009">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0210">아이 너트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0018" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_WASHER" UID="TBFU_0002">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0211">와셔</FlyoutName>
+            <SmallImage Name="WIL_SFWA16.bmp" />
+            <LargeImage Name="WIL_SFWA16.bmp" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0010">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_SNAPRING" UID="TBFU_0004">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0212">스냅링</FlyoutName>
+            <SmallImage Name="WIL_CT-SRS16.bmp" />
+            <LargeImage Name="WIL_CT-SRS16.bmp" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0011">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0213">평행 핀</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0032" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0012">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_SHAPESTEEL" UID="TBFU_0006">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0214">형강</FlyoutName>
+            <SmallImage Name="WIL_ANGLE16.bmp" />
+            <LargeImage Name="WIL_ANGLE16" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0013">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_BEARING" UID="TBFU_0008">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0215">베어링</FlyoutName>
+            <SmallImage Name="WIL_B-BR16.bmp" />
+            <LargeImage Name="WIL_B-BR16.bmp" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0014">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_SPRING" UID="TBFU_0010">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0216">스프링</FlyoutName>
+            <SmallImage Name="WIL_SPRING-C16.BMP" />
+            <LargeImage Name="WIL_SPRING-C16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0015">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0016">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0217">롤러 체인용 스프로킷</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0056" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0017">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0018">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0218">미터 탭</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0058" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0019">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0219">파이프 탭</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0060" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0020">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0220">드릴</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0062" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0021">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0221">카운터 보우</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0064" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0022">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0222">카운터 씽킹</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0066" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0023">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0024">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0223">중심선 그리기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0068" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0025">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0224">Washer &amp; Collar</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0070" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0026">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0225">Slot</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0072" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0027">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0226">Shaft 절단 표시</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0074" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0028">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0227">두원의 접선 그리기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0076" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0029">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0228">구름형 수정 기호</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0078" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0030">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0229">용접 표시</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0080" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0031">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_DIMSCALEBOX" UID="TBFU_0012">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0230">Dimscale Box</FlyoutName>
+            <SmallImage Name="WIL_DIMSCALEBOX16.BMP" />
+            <LargeImage Name="WIL_DIMSCALEBOX16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_DWG-ALIGN" UID="TBFU_0014">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0231">도면 위치 정렬</FlyoutName>
+            <SmallImage Name="WIL_DWG-ALIGN16.BMP" />
+            <LargeImage Name="WIL_DWG-ALIGN16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0032">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0232">다듬질 기호</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0120" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0033">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0233">형상 공차</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0122" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0034">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0234">끼워맞춤 공차</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0124" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0035">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0235">치수 공차</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0126" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0036">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0236">지시선</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0128" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0037">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0237">치수 화살표 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0130" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_PI" UID="TBFU_0016">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0238">Ø 삽입</FlyoutName>
+            <SmallImage Name="WIL_ADD-PI16.BMP" />
+            <LargeImage Name="WIL_ADD-PI16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_OUTSIDEZISE" UID="TBFU_0018">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0239">외각 치수 넣기</FlyoutName>
+            <SmallImage Name="WIL_OUTSIDESIZE16.BMP" />
+            <LargeImage Name="WIL_OUTSIDESIZE16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0038">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0039">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0240">문자 편집</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0156" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_PLOT" UID="TBFU_0020">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0241">신속 인쇄</FlyoutName>
+            <SmallImage Name="WIL_QUICK-PLOT16.BMP" />
+            <LargeImage Name="WIL_QUICK-PLOT16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_WBLOCK" UID="TBFU_0022">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0242">신속 WBLOCK, 도면 합치기</FlyoutName>
+            <SmallImage Name="WIL_WBLOCK16.BMP" />
+            <LargeImage Name="WIL_WBLOCK16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0040">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0243">신속 선택</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0158" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_MA-BLOCK" UID="TBFU_0024">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0244">제자리 BLOCK 만들기</FlyoutName>
+            <SmallImage Name="WIL_MA-BLOCK16.BMP" />
+            <LargeImage Name="WIL_MA-BLOCK16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0041">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0245">숫자 증가</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0166" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0042">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_OTHERUTIL2" UID="TBFU_0026">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0246">수정 유틸</FlyoutName>
+            <SmallImage Name="WIL_LAYER-CHANGE16.BMP" />
+            <LargeImage Name="WIL_LAYER-CHANGE16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0043">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0044">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0247">중량 계산기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0182" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0045">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0046">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0248">수량 수정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0152" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0047">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0249">Part List 작성</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0154" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0048">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_CONFIG" UID="TBFU_0028">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0250">Config</FlyoutName>
+            <SmallImage Name="WIL_CFG16.bmp" />
+            <LargeImage Name="WIL_CFG16.bmp" />
+          </ToolbarFlyout>
+        </Toolbar>
+        <Toolbar ToolbarOrient="bottom" ToolbarVisible="show" xval="0" yval="1" rows="49" UID="TBU_0004">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>Willow-L</Alias>
+          <Name xlate="true" UID="XLS_0251">WILLOW-L</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0049">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0252">볼트 &amp; 너트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0002" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0050">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0253">육각 머리볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0004" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0051">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0254">육각 렌치볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0006" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0052">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0255">접시 머리볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0008" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0053">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0256">둥근 렌치볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0010" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0054">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0257">아이 볼트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0012" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0055">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0258">육각 렌치 멈춤나사</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0014" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0056">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0259">육각 너트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0016" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0057">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0260">아이 너트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0018" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0058">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0261">스프링+평와셔</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0020" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0059">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0262">스프링 와셔</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0022" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0060">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0263">평 와셔</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0024" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0061">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0062">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0264">C형 축용</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0026" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0063">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0265">C형 구멍용</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0028" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0064">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0266">E형 축용</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0030" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0065">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0267">평행 핀</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0032" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0066">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0067">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0268">앵글 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0034" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0068">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0269">채널 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0036" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0069">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0270">I 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0038" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0070">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0271">H 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0040" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0071">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0272">각 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0042" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0072">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0273">프로 파일</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0044" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0073">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0074">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0274">깊은홈 볼베어링</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0046" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0075">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0275">DU형 BUSH</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0048" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0076">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0276">DUF형 BUSH</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0050" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0077">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0078">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0277">압축 스프링</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0052" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0079">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0278">인장 스프링</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0054" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0080">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0081">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0279">롤러 체인용 스프로킷</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0056" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0082">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0083">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0280">미터 탭</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0058" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0084">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0281">파이프 탭</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0060" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0085">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0282">드릴</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0062" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0086">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0283">카운터 보우</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0064" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0087">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0284">카운터 씽킹</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0066" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0088">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0089">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0285">중심선 그리기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0068" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0090">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0286">Washer &amp; Collar</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0070" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0091">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0287">Slot</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0072" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0092">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0288">Shaft 절단 표시</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0074" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0093">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0289">두원의 접선 그리기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0076" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0094">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0290">구름형 수정 기호</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0078" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0095">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0291">용접 표시</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0080" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0096">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0097">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0292">Dimscale Box - Form 선택</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0096" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0098">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0293">Dimscale Box - 직사각형 작도</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0098" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0099">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0294">Dimscale Box 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0100" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0100">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0295">선형 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0102" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0101">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0296">정렬 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0104" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0102">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0297">반지름 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0106" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0103">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0298">지름 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0108" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0104">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0299">각도 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0110" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0105">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0300">지시선 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0112" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0106">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0301">업데이트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0114" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0107">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_DWG-ALIGN" UID="TBFU_0030">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0302">도면 위치 정렬</FlyoutName>
+            <SmallImage Name="WIL_DWG-ALIGN16.BMP" />
+            <LargeImage Name="WIL_DWG-ALIGN16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0108">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0109">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0303">다듬질 기호</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0120" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0110">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0304">형상 공차</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0122" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0111">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0305">끼워맞춤 공차</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0124" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0112">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0306">치수 공차</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0126" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0113">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0307">지시선</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0128" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0114">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0308">치수 화살표 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0130" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_PI" UID="TBFU_0032">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0309">Ø 삽입</FlyoutName>
+            <SmallImage Name="WIL_ADD-PI16.BMP" />
+            <LargeImage Name="WIL_ADD-PI16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0115">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0116">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0310">문자 편집</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0156" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0117">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0118">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0311">신속 인쇄</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0144" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0119">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0312">신속 인쇄 - PDF</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0146" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0120">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0121">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0313">신속 WBLOCK</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0148" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0122">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0314">도면 합치기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0150" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0123">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0124">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0315">신속 선택</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0158" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0125">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0126">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0316">제자리 BLOCK 만들기 - 좌측 하단</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0160" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0127">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0317">제자리 BLOCK 만들기 - 사용자 지정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0162" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0128">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0318">제자리 BLOCK 만들기 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0164" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0129">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0130">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0319">숫자 증가</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0166" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0131">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarFlyout UseOwnIcon="false" pTargetAlias="WIL_OTHERUTIL2" UID="TBFU_0034">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <FlyoutName xlate="true" UID="XLS_0320">수정 유틸</FlyoutName>
+            <SmallImage Name="WIL_LAYER-CHANGE16.BMP" />
+            <LargeImage Name="WIL_LAYER-CHANGE16.BMP" />
+          </ToolbarFlyout>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0132">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0133">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0321">중량 계산기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0182" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0134">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0135">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0322">수량 수정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0152" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0136">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0323">Part List 작성</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0154" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="true" UID="TBBU_0137">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0138">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0324">Config</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0184" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0139">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0325">단축키 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0186" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0140">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0326">Update 이력</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0188" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0006">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_WASHER</Alias>
+          <Name xlate="true" UID="XLS_0327">WIL_WASHER</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0141">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0328">스프링+평와셔</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0020" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0142">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0329">스프링 와셔</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0022" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0143">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0330">평 와셔</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0024" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0008">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_SNAPRING</Alias>
+          <Name xlate="true" UID="XLS_0331">WIL_SNAPRING</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0144">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0332">C형 축용</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0026" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0145">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0333">C형 구멍용</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0028" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0146">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0334">E형 축용</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0030" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0010">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_SHAPESTEEL</Alias>
+          <Name xlate="true" UID="XLS_0335">WIL_SHAPESTEEL</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0147">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0336">앵글 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0034" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0148">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0337">채널 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0036" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0149">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0338">I 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0038" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0150">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0339">H 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0040" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0151">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0340">각 형강</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0042" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0152">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0341">프로 파일</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0044" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0012">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_SPRING</Alias>
+          <Name xlate="true" UID="XLS_0342">WIL_SPRING</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0153">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0343">압축 스프링</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0052" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0154">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0344">인장 스프링</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0054" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0014">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_BEARING</Alias>
+          <Name xlate="true" UID="XLS_0345">WIL_BEARING</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0155">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0346">깊은홈 볼베어링</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0046" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0156">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0347">DU형 BUSH</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0048" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0157">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0348">DUF형 BUSH</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0050" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="115" rows="1" UID="TBU_0016">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_DIMSCALEBOX</Alias>
+          <Name xlate="true" UID="XLS_0349">WIL_DIMSCALEBOX</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0158">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0350">Dimscale Box - Form 선택</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0096" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0159">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0351">Dimscale Box - 직사각형 작도</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0098" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0160">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0352">Dimscale Box 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0100" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0161">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0353">선형 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0102" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0162">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0354">정렬 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0104" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0163">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0355">반지름 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0106" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0164">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0356">지름 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0108" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0165">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0357">각도 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0110" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0166">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0358">지시선 치수</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0112" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0167">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0359">업데이트</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0114" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="215" rows="1" UID="TBU_0018">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_DWG-ALIGN</Alias>
+          <Name xlate="true" UID="XLS_0360">WIL_DWG-ALIGN</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0168">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0361">도면 위치 정렬</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0116" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0169">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0362">도면 위치 정렬 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0118" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="215" rows="1" UID="TBU_0020">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_OUTSIDEZISE</Alias>
+          <Name xlate="true" UID="XLS_0363">WIL_OUTSIDEZISE</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0170">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0364">외각 치수 넣기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0136" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0171">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0365">외각 치수 넣기 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0138" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0022">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_PI</Alias>
+          <Name xlate="true" UID="XLS_0366">WIL_PI</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0172">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0367">Ø 삽입</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0132" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0173">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0368">Ø 삭제</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0134" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="315" rows="1" UID="TBU_0024">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_TODAY</Alias>
+          <Name xlate="true" UID="XLS_0369">WIL_TODAY</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0174">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0370">현재 날짜 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0140" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0175">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0371">현재 날짜 변경 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0142" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="315" rows="1" UID="TBU_0026">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_PLOT</Alias>
+          <Name xlate="true" UID="XLS_0372">WIL_PLOT</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0176">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0373">신속 인쇄</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0144" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0177">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0374">신속 인쇄 - PDF</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0146" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="415" rows="1" UID="TBU_0028">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_MA-BLOCK</Alias>
+          <Name xlate="true" UID="XLS_0375">WIL_MA-BLOCK</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0178">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0376">제자리 BLOCK 만들기 - 좌측 하단</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0160" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0179">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0377">제자리 BLOCK 만들기 - 사용자 지정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0162" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0180">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0378">제자리 BLOCK 만들기 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0164" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0030">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_WBLOCK</Alias>
+          <Name xlate="true" UID="XLS_0379">WIL_WBLOCK</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0181">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0380">신속 WBLOCK</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0148" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0182">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0381">도면 합치기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0150" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0032">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_CONFIG</Alias>
+          <Name xlate="true" UID="XLS_0382">WIL_CONFIG</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0183">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0383">Config</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0184" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0184">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0384">단축키 설정</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0186" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0185">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0385">Update 이력</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0188" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0034">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_OTHERUTIL1</Alias>
+          <Name xlate="true" UID="XLS_0386">WIL_OTHERUTIL1</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0186">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0387">양단 OFFSET</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0082" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0187">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0388">등간격 나누기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0084" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0188">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0389">외곽 테두리 그리기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0086" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0189">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0390">CrossLine 그리기 - 2점</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0088" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0190">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0391">CrossLine 그리기 - 선택</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0090" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0191">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0392">문자 복사</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0092" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0192">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0393">블록 복사</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0094" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0036">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_OTHERUTIL2</Alias>
+          <Name xlate="true" UID="XLS_0394">WIL_OTHERUTIL2</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0193">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0395">Layer 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0168" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0194">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0396">색상 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0170" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0195">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0397">Z축 0값 만들기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0172" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0196">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0398">칫수만 삭제</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0174" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0197">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0399">Block명 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0176" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0198">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0400">배열 복사</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0178" />
+            </MenuItem>
+          </ToolbarButton>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0199">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0401">Circle 크기 변경</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0180" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+        <Toolbar ToolbarOrient="floating" ToolbarVisible="hide" xval="391" yval="515" rows="1" UID="TBU_0038">
+          <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+          <Alias>WIL_OTHERUTIL3</Alias>
+          <Alias>WIL_OTHERUTIL2</Alias>
+          <Name xlate="true" UID="XLS_0402">WIL_OTHERUTIL2</Name>
+          <ToolbarButton IsSeparator="false" UID="TBBU_0200">
+            <ModifiedRev MajorVersion="17" MinorVersion="1" UserVersion="1" />
+            <Name xlate="true" UID="XLS_0403">중량 계산기</Name>
+            <MenuItem>
+              <MacroRef MenuMacroID="MMU_0182" />
+            </MenuItem>
+          </ToolbarButton>
+        </Toolbar>
+      </ToolbarRoot>
+      <ScreenMenuRoot />
+      <ImageMenuRoot />
+      <TabletMenuRoot />
+      <DoubleClickRoot />
+      <ToolPanelRoot />
+      <PanelSetRoot>
+        <PanelSet UID="PSTU_0001" />
+      </PanelSetRoot>
+    </MenuRoot>
+  </MenuGroup>
+</CustSection>

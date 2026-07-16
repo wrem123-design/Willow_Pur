@@ -1,0 +1,33 @@
+# Private machine-bound license builds
+/WIL_LICENSE.VLX
+/WIL_LICENSE.fas
+/WIL_LICENSE.prv
+/WIL_LICENSECHE.FAS
+
+# Obsolete bootstrap binaries replaced by the free source entry points
+/WILLOW.VLX
+/WIL_SHORTCUT.VLX
+
+# Legacy menu backups not used by the installer
+/MENU/willow-1.cuix
+/MENU/willow.bak.cuix
+/MENU/willow_light.mnr
+
+# Historical machine-bound copies and Windows Explorer metadata
+/backup/
+Thumbs.db
+
+# Visual LISP build metadata may contain local paths
+/**/*.prv
+
+# Per-user recent drawing and plot history
+/MEMORY/*.SCR
+
+# Local verification and installer output
+*.log
+*.err
+/install-backup*.json
+/_install-backups/
+/_legacy-license-backup/
+/_legacy-module-backup/
+/third_party/*.msi

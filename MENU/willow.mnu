@@ -1,0 +1,494 @@
+***MENUGROUP=WILLOW
+
+***POP1
+[Willow]
+[->볼트 && 너트 류]
+[볼트 && 너트]^c^p(if (not c:wil_bolt-nut) (load "wil_bolt-nut"))(princ);wil_bolt-nut
+[--]
+[육각 머리볼트]^c^p(if (not c:wil_hex-b) (load "wil_hex-b"))(princ);wil_hex-b
+[육각 렌치볼트]^c^p(if (not c:wil_wre-b) (load "wil_wre-b"))(princ);wil_wre-b
+[접시 머리볼트]^c^p(if (not c:wil_flush) (load "wil_flush"))(princ);wil_flush
+[둥근 렌치볼트]^c^p(if (not c:wil_rh-wre) (load "wil_rh-wre"))(princ);wil_rh-wre
+[아이 볼트]^c^p(if (not c:wil_eye-b) (load "wil_eye-b"))(princ);wil_eye-b
+[육각 렌치 멈춤나사"]^c^p(if (not c:wil_wre-sets) (load "wil_wre-sets"))(princ);wil_wre-sets
+[--]
+[육각 너트]^c^p(if (not c:wil_hex-n) (load "wil_hex-n"))(princ);wil_hex-n
+[아이 너트]^c^p(if (not c:wil_eye-n) (load "wil_eye-n"))(princ);wil_eye-n
+[--]
+[스프링+평와셔]^c^p(if (not c:wil_sfwa) (load "wil_sfwa"))(princ);wil_sfwa
+[스프링 와셔]^c^p(if (not c:wil_sp-w) (load "wil_sp-w"))(princ);wil_sp-w
+[<-평 와셔]^c^p(if (not c:wil_fl-w) (load "wil_fl-w"))(princ);wil_fl-w
+
+[--]
+
+[->스냅링 && 핀 류]
+[C형 축용]^c^p(if (not c:wil_ct-srs) (load "wil_ct-srs"))(princ);wil_ct-srs
+[C형 구멍용]^c^p(if (not c:wil_ct-srh) (load "wil_ct-srh"))(princ);wil_ct-srh
+[E형 축용]^c^p(if (not c:wil_et-sr) (load "wil_et-sr"))(princ);wil_et-sr
+[--]
+[<-평행 핀]^c^p(if (not c:wil_pa-pin) (load "wil_pa-pin"))(princ);wil_pa-pin
+
+[--]
+
+[->형강 류]
+[앵글 형강]^c^p(if (not c:wil_angle) (load "wil_angle"))(princ);wil_angle
+[채널 형강]^c^p(if (not c:wil_channel) (load "wil_channel"))(princ);wil_channel
+[I 형강]^c^p(if (not c:wil_ibeam) (load "wil_ibeam"))(princ);wil_ibeam
+[H 형강]^c^p(if (not c:wil_hbeam) (load "wil_hbeam"))(princ);wil_hbeam
+[각 형강]^c^p(if (not c:wil_sqpp) (load "wil_sqpp"))(princ);wil_sqpp
+[<-프로 파일]^c^p(if (not c:wil_profile) (load "wil_profile"))(princ);wil_profile
+
+[--]
+
+[->베어링 류]
+[깊은홈 볼베어링]^c^p(if (not c:wil_b-br) (load "wil_b-br"))(princ);wil_b-br
+[DU형 BUSH]^c^p(if (not c:wil_dubush-du) (load "wil_dubush-du"))(princ);wil_dubush-du
+[<-DUF형 BUSH]^c^p(if (not c:wil_dubush-duf) (load "wil_dubush-duf"))(princ);wil_dubush-duf
+
+[--]
+
+[->스프링 류]
+[압축 스프링]^c^p(if (not c:wil_spring-c) (load "wil_spring-c"))(princ);wil_spring-c
+[<-인장 스프링]^c^p(if (not c:wil_spring-e) (load "wil_spring-e"))(princ);wil_spring-e
+
+[--]
+
+[->기어 && 풀리 류]
+[<-롤러 체인용 스프로킷]^c^p(if (not c:wil_sprocket) (load "wil_sprocket"))(princ);wil_sprocket
+
+[--]
+
+[->작도 유틸리티]
+[미터 탭]^c^p(if (not c:wil_me-tap) (load "wil_me-tap"))(princ);wil_me-tap
+[파이프 탭]^c^p(if (not c:wil_pi-tap) (load "wil_pi-tap"))(princ);wil_pi-tap
+[드릴]^c^p(if (not c:wil_drill) (load "wil_drill"))(princ);wil_drill
+[카운터 보우]^c^p(if (not c:wil_co-bore) (load "wil_co-bore"))(princ);wil_co-bore
+[카운터 씽킹]^c^p(if (not c:wil_co-sink) (load "wil_co-sink"))(princ);wil_co-sink
+[--]
+[중심선 그리기]^c^p(if (not c:wil_centerline) (load "wil_centerline"))(princ);wil_centerline
+[Washer && Collar]^c^p(if (not c:wil_washer) (load "wil_washer"))(princ);wil_washer
+[Slot]^c^p(if (not c:wil_slot) (load "wil_slot"))(princ);wil_slot
+[Shaft 절단 표시]^c^p(if (not c:wil_shaft-ct) (load "wil_shaft-ct"))(princ);wil_shaft-ct
+[두원의 접선 그리기]^c^p(if (not c:wil_tangent-l) (load "wil_tangent-l"))(princ);wil_tangent-l
+[구름형 수정 기호]^c^p(if (not c:wil_revcloud) (load "wil_revcloud"))(princ);wil_revcloud
+[용접 표시]^c^p(if (not c:wil_weldmark) (load "wil_weldmark"))(princ);wil_weldmark
+[--]
+[양단 OFFSET]^c^p(if (not c:wil_BothSide-Offset) (load "wil_BothSide-Offset"))(princ);wil_BothSide-Offset
+[등간격 나누기]^c^p(if (not c:wil_equal-interval) (load "wil_equal-interval"))(princ);wil_equal-interval
+[외곽 테두리 그리기]^c^p(if (not c:wil_boundary) (load "wil_boundary"))(princ);wil_boundary
+[CrossLine 그리기 - 2점]^c^p(if (not c:wil_crossline2p) (load "wil_crossline"))(princ);wil_crossline2p
+[CrossLine 그리기 - 선택]^c^p(if (not c:wil_crosslineent) (load "wil_crossline"))(princ);wil_crosslineent
+[문자 복사]^c^p(if (not c:wil_textcopy) (load "wil_textcopy"))(princ);wil_textcopy
+[<-블록 복사]^c^p(if (not c:wil_blockcopy) (load "wil_blockcopy"))(princ);wil_blockcopy
+
+[--]
+
+[->치수 유틸리티]
+//[->Dimscale Box]
+[Dimscale Box - Form 선택]^c^p(if (not c:wil_dimscaleboxA) (load "wil_dimscalebox"))(princ);wil_dimscaleboxA
+[Dimscale Box - 직사각형 작도]^c^p(if (not c:wil_dimscaleboxB) (load "wil_dimscalebox"))(princ);wil_dimscaleboxB
+[Dimscale Box 설정]^c^p(if (not c:wil_dimscaleboxcon) (load "wil_dimscalebox"))(princ);wil_dimscaleboxcon
+[선형 치수]^c^p(if (not c:wdimlinear) (load "wil_dimscaleboxsc"))(princ);wdimlinear
+[정렬 치수]^c^p(if (not c:wdimaligned) (load "wil_dimscaleboxsc"))(princ);wdimaligned
+[반지름 치수]^c^p(if (not c:wDIMRADIUS) (load "wil_dimscaleboxsc"))(princ);wDIMRADIUS
+[지름 치수]^c^p(if (not c:wDIMDIAMETER) (load "wil_dimscaleboxsc"))(princ);wDIMDIAMETER
+[각도 치수]^c^p(if (not c:wDIMANGULAR) (load "wil_dimscaleboxsc"))(princ);wDIMANGULAR
+[지시선 치수]^c^p(if (not c:wleader) (load "wil_dimscaleboxsc"))(princ);wleader
+[업데이트]^c^p(if (not c:wupdate) (load "wil_dimscaleboxsc"))(princ);wupdate
+[--]
+//[->도면 위치 정렬]
+[도면 위치 정렬]^c^p(if (not c:wil_dwg-align) (load "wil_dwg-align"))(princ);wil_dwg-align
+[도면 위치 정렬 설정]^c^p(if (not c:wil_dwg-aligncon) (load "wil_dwg-align"))(princ);wil_dwg-aligncon
+[--]
+[다듬질 기호]^c^p(if (not c:wil_finishmark) (load "wil_finishmark"))(princ);wil_finishmark
+[형상 공차]^c^p(if (not c:wil_geo-tol) (load "wil_geo-tol"))(princ);wil_geo-tol
+[끼워맞춤 공차]^c^p(if (not c:wil_fit-tol) (load "wil_fit-tol"))(princ);wil_fit-tol
+[치수 공차]^c^p(if (not c:wil_dim-tol) (load "wil_dim-tol"))(princ);wil_dim-tol
+[지시선]^c^p(if (not c:wil_leader) (load "wil_leader"))(princ);wil_leader
+[치수 화살표 변경]^c^p(if (not c:wil_dim-arrow) (load "wil_dim-arrow"))(princ);wil_dim-arrow
+[--]
+[Ø 삽입]^c^p(if (not c:wil_add-pi) (load "wil_add-pi"))(princ);wil_add-pi
+[Ø 삭제]^c^p(if (not c:wil_del-pi) (load "wil_add-pi"))(princ);wil_del-pi
+[--]
+//[->외각 치수 넣기]
+[외각 치수 넣기]^c^p(if (not c:wil_outsidesize) (load "wil_outsidesize"))(princ);wil_outsidesize
+[외각 치수 넣기 설정]^c^p(if (not c:wil_outsidesizecon) (load "wil_outsidesize"))(princ);wil_outsidesizecon
+[--]
+//[->현재 날짜 변경]
+[현재 날짜 변경]^c^p(if (not c:wil_today) (load "wil_today"))(princ);wil_today
+[<-현재 날짜 변경 설정]^c^p(if (not c:wil_todaycon) (load "wil_today"))(princ);wil_todaycon
+
+[--]
+
+[->출력 유틸리티]
+[신속 인쇄]^c^p(if (not c:wil_quick-plot) (load "wil_quick-plot"))(princ);wil_quick-plot
+[신속 인쇄 - PDF]^c^p(if (not c:wil_quick-pdfplot) (load "wil_quick-pdfplot"))(princ);wil_quick-pdfplot
+[--]
+//[->신속 WBLOCK, 도면합치기]
+[신속 WBLOCK]^c^p(if (not c:wil_wblock) (load "wil_wblock"))(princ);wil_wblock
+[도면 합치기]^c^p(if (not c:wil_dwg-combine) (load "wil_dwg-combine"))(princ);wil_dwg-combine
+[--]
+[수량 수정]^c^p(if (not c:wil_cal-qty) (load "wil_cal-qty"))(princ);wil_cal-qty
+[<-Part List 작성]^c^p(if (not c:wil_partlist) (load "wil_partlist"))(princ);wil_partlist
+
+[--]
+
+[->수정 유틸리티]
+[문자 편집]^c^p(if (not c:wil_ddedit) (load "wil_ddedit"))(princ);wil_ddedit
+[--]
+[신속 선택]^c^p(if (not c:wil_quick-select) (load "wil_quick-select"))(princ);wil_quick-select
+[--]
+//[->제자리 BLOCK 만들기]
+[제자리 BLOCK 만들기 - 좌측 하단]^c^p(if (not c:wil_ma-blockB) (load "wil_ma-block"))(princ);wil_ma-blockB
+[제자리 BLOCK 만들기 - 사용자 지정]^c^p(if (not c:wil_ma-blockA) (load "wil_ma-block"))(princ);wil_ma-blockA
+[제자리 BLOCK 만들기 설정]^c^p(if (not c:wil_ma-blockcon) (load "wil_ma-block"))(princ);wil_ma-blockcon
+[--]
+[숫자 증가]^c^p(if (not c:wil_inc-num) (load "wil_inc-num"))(princ);wil_inc-num
+[--]
+[Layer 변경]^c^p(if (not c:wil_layer-change) (load "wil_layer-change"))(princ);wil_layer-change
+[색상 변경]^c^p(if (not c:wil_color-change) (load "wil_color-change"))(princ);wil_color-change
+[Z축 0값 만들기]^c^p(if (not c:wil_3d2d) (load "wil_3d2d"))(princ);wil_3d2d
+[칫수만 삭제]^c^p(if (not c:wil_dim-erase) (load "wil_dim-erase"))(princ);wil_dim-erase
+[Block명 변경]^c^p(if (not c:wil_renameblock) (load "wil_renameblock"))(princ);wil_renameblock
+[배열 복사]^c^p(if (not c:wil_arraycopy) (load "wil_arraycopy"))(princ);wil_arraycopy
+[<-Circle 크기 변경]^c^p(if (not c:wil_circlechange) (load "wil_circlechange"))(princ);wil_circlechange
+
+
+[--]
+
+[->기타 유틸리티]
+[<-중량 계산기]^c^p(if (not c:wil_weight) (load "wil_weight"))(princ);wil_weight
+
+[--]
+[Config]^C^Cwil_lineconfig
+[단축키 설정]^c^p(if (not c:wil_shortcut) (load "wil_shortcut"))(princ);wil_shortcut
+[Update 이력]^c^p(if (not c:wil_history) (load "wil_history"))(princ);wil_history
+
+
+***TOOLBARS
+**Willow
+[_Toolbar("WILLOW", _Bottom, _Show, 0, 0, 49)]
+[_Button("볼트 & 너트", "WIL_BOLT-NUT16.bmp", "WIL_BOLT-NUT16.bmp")]^c^p(if (not c:wil_bolt-nut) (load "wil_bolt-nut"))(princ);wil_bolt-nut
+[_Button("육각 머리볼트", "WIL_HEX-B16.bmp", "WIL_HEX-B16.bmp")]^c^p(if (not c:wil_hex-b) (load "wil_hex-b"))(princ);wil_hex-b
+[_Button("육각 렌치볼트", "WIL_WRE-B16.bmp", "WIL_WRE-B16.bmp")]^c^p(if (not c:wil_wre-b) (load "wil_wre-b"))(princ);wil_wre-b
+[_Button("접시 머리볼트", "WIL_FLUSH16.bmp", "WIL_FLUSH16.bmp")]^c^p(if (not c:wil_flush) (load "wil_flush"))(princ);wil_flush
+[_Button("둥근 렌치볼트", "WIL_RH-WRE16.bmp", "WIL_RH-WRE16.bmp")]^c^p(if (not c:wil_rh-wre) (load "wil_rh-wre"))(princ);wil_rh-wre
+[_Button("아이 볼트", "WIL_EYE-B16.bmp", "WIL_EYE-B16.bmp")]^c^p(if (not c:wil_eye-b) (load "wil_eye-b"))(princ);wil_eye-b
+[_Button("육각 렌치 멈춤나사", "WIL_WRE-SETS16.bmp", "WIL_WRE-SETS16.bmp")]^c^p(if (not c:wil_wre-sets) (load "wil_wre-sets"))(princ);wil_wre-sets
+[_Button("육각 너트", "WIL_HEX-N16.bmp", "WIL_HEX-N16.bmp")]^c^p(if (not c:wil_hex-n) (load "wil_hex-n"))(princ);wil_hex-n
+[_Button("아이 너트", "WIL_EYE-N16.bmp", "WIL_EYE-N16.bmp")]^c^p(if (not c:wil_eye-n) (load "wil_eye-n"))(princ);wil_eye-n
+[_Flyout("와셔",WIL_SFWA16.bmp, WIL_SFWA16.bmp, _OtherIcon, WILLOW.WIL_WASHER)]
+//[_Button("스프링+평와셔", "WIL_SFWA16.bmp", "WIL_SFWA16.bmp")]^c^p(if (not c:wil_sfwa) (load "wil_sfwa"))(princ);wil_sfwa
+//[_Button("스프링 와셔", "WIL_SP-W16.bmp", "WIL_SP-W16.bmp")]^c^p(if (not c:wil_sp-w) (load "wil_sp-w"))(princ);wil_sp-w
+//[_Button("평 와셔", "WIL_FL-W16.bmp", "WIL_FL-W16.bmp")]^c^p(if (not c:wil_fl-w) (load "wil_fl-w"))(princ);wil_fl-w
+[--]
+[_Flyout("스냅링",WIL_CT-SRS16.bmp, WIL_CT-SRS16.bmp, _OtherIcon, WILLOW.WIL_SNAPRING)]
+//[_Button("C형 축용", "WIL_CT-SRS16.bmp", "WIL_CT-SRS16.bmp")]^c^p(if (not c:wil_ct-srs) (load "wil_ct-srs"))(princ);wil_ct-srs
+//[_Button("C형 구멍용", "WIL_CT-SRH16.bmp", "WIL_CT-SRH16.bmp")]^c^p(if (not c:wil_ct-srh) (load "wil_ct-srh"))(princ);wil_ct-srh
+//[_Button("E형 축용", "WIL_ET-SR16.bmp", "WIL_ET-SR16.bmp")]^c^p(if (not c:wil_et-sr) (load "wil_et-sr"))(princ);wil_et-sr
+[_Button("평행 핀", "WIL_PA-PIN16.bmp", "WIL_PA-PIN16.bmp")]^c^p(if (not c:wil_pa-pin) (load "wil_pa-pin"))(princ);wil_pa-pin
+[--]
+[_Flyout("형강",WIL_ANGLE16.bmp, WIL_ANGLE16, _OtherIcon, WILLOW.WIL_SHAPESTEEL)]
+//[_Button("앵글 형강", "WIL_ANGLE16.bmp", "WIL_ANGLE16.bmp")]^c^p(if (not c:wil_angle) (load "wil_angle"))(princ);wil_angle
+//[_Button("채널 형강", "WIL_CHANNEL16.bmp", "WIL_CHANNEL16.bmp")]^c^p(if (not c:wil_channel) (load "wil_channel"))(princ);wil_channel
+//[_Button("I 형강", "WIL_IBEAM16.bmp", "WIL_IBEAM16.bmp")]^c^p(if (not c:wil_ibeam) (load "wil_ibeam"))(princ);wil_ibeam
+//[_Button("H 형강", "WIL_HBEAM16.bmp", "WIL_HBEAM16.bmp")]^c^p(if (not c:wil_hbeam) (load "wil_hbeam"))(princ);wil_hbeam
+//[_Button("각 형강", "WIL_SQPP16.bmp", "WIL_SQPP16.bmp")]^c^p(if (not c:wil_sqpp) (load "wil_sqpp"))(princ);wil_sqpp
+//[_Button("프로 파일", "WIL_PROFILE16.bmp", "WIL_PROFILE16.bmp")]^c^p(if (not c:wil_profile) (load "wil_profile"))(princ);wil_profile
+[--]
+[_Flyout("베어링",WIL_B-BR16.bmp, WIL_B-BR16.bmp, _OtherIcon, WILLOW.WIL_BEARING)]
+//[_Button("깊은홈 볼베어링", "WIL_B-BR16.bmp", "WIL_B-BR16.bmp")]^c^p(if (not c:wil_b-br) (load "wil_b-br"))(princ);wil_b-br
+[--]
+[_Flyout("스프링",WIL_SPRING-C16.BMP, WIL_SPRING-C16.BMP, _OtherIcon, WILLOW.WIL_SPRING)]
+//[_Button("압축 스프링", "WIL_SPRING-C16.BMP", "WIL_SPRING-C16.BMP")]^c^p(if (not c:wil_spring-c) (load "wil_spring-c"))(princ);wil_spring-c
+//[_Button("인장 스프링", "WIL_SPRING-E16.bmp", "WIL_SPRING-E16.bmp")]^c^p(if (not c:wil_spring-e) (load "wil_spring-e"))(princ);wil_spring-e
+[--]
+[_Button("롤러 체인용 스프로킷", "WIL_SPROCKET16.bmp", "WIL_SPROCKET16.bmp")]^c^p(if (not c:wil_sprocket) (load "wil_sprocket"))(princ);wil_sprocket
+[--]
+[_Button("미터 탭", "WIL_ME-TAP16.bmp", "WIL_ME-TAP16.bmp")]^c^p(if (not c:wil_me-tap) (load "wil_me-tap"))(princ);wil_me-tap
+[_Button("파이프 탭", "WIL_PI-TAP16.bmp", "WIL_PI-TAP16.bmp")]^c^p(if (not c:wil_pi-tap) (load "wil_pi-tap"))(princ);wil_pi-tap
+[_Button("드릴", "WIL_DRILL16.bmp", "WIL_DRILL16.bmp")]^c^p(if (not c:wil_drill) (load "wil_drill"))(princ);wil_drill
+[_Button("카운터 보우", "WIL_CO-BORE16.bmp", "WIL_CO-BORE16.bmp")]^c^p(if (not c:wil_co-bore) (load "wil_co-bore"))(princ);wil_co-bore
+[_Button("카운터 씽킹", "WIL_CO-SINK16.bmp", "WIL_CO-SINK16.bmp")]^c^p(if (not c:wil_co-sink) (load "wil_co-sink"))(princ);wil_co-sink
+[--]
+[_Button("중심선 그리기", "WIL_CENTERLINE16.bmp", "WIL_CENTERLINE16.bmp")]^c^p(if (not c:wil_centerline) (load "wil_centerline"))(princ);wil_centerline
+[_Button("Washer & Collar", "WIL_WASHER16.bmp", "WIL_WASHER16.bmp")]^c^p(if (not c:wil_washer) (load "wil_washer"))(princ);wil_washer
+[_Button("Slot", "WIL_SLOT16.bmp", "WIL_SLOT16.bmp")]^c^p(if (not c:wil_slot) (load "wil_slot"))(princ);wil_slot
+[_Button("Shaft 절단 표시", "Wil_Shaft-ct16.bmp", "Wil_Shaft-ct16.bmp")]^c^p(if (not c:wil_shaft-ct) (load "wil_shaft-ct"))(princ);wil_shaft-ct
+[_Button("두원의 접선 그리기", "Wil_Tangent-l16.BMP", "Wil_Tangent-l16.BMP")]^c^p(if (not c:wil_tangent-l) (load "wil_tangent-l"))(princ);wil_tangent-l
+[_Button("구름형 수정 기호", "Wil_RevCloud16.BMP", "Wil_RevCloud16.BMP")]^c^p(if (not c:wil_revcloud) (load "wil_revcloud"))(princ);wil_revcloud
+[_Button("용접 표시", "Wil_WELDMARK16.BMP", "Wil_WELDMARK16.BMP")]^c^p(if (not c:wil_weldmark) (load "wil_weldmark"))(princ);wil_weldmark
+[--]
+[_Flyout("Dimscale Box",WIL_DIMSCALEBOX16.BMP, WIL_DIMSCALEBOX16.BMP, _OtherIcon, WILLOW.WIL_DIMSCALEBOX)]
+[_Flyout("도면 위치 정렬",WIL_DWG-ALIGN16.BMP, WIL_DWG-ALIGN16.BMP, _OtherIcon, WILLOW.WIL_DWG-ALIGN)]
+[_Button("다듬질 기호", "WIL_FINISHMARK16.bmp", "WIL_FINISHMARK16.bmp")]^c^p(if (not c:wil_finishmark) (load "wil_finishmark"))(princ);wil_finishmark
+[_Button("형상 공차", "WIL_GEO-TOL16.bmp", "WIL_GEO-TOL16.bmp")]^c^p(if (not c:wil_geo-tol) (load "wil_geo-tol"))(princ);wil_geo-tol
+[_Button("끼워맞춤 공차", "WIL_FIT-TOL16.bmp", "WIL_FIT-TOL16.bmp")]^c^p(if (not c:wil_fit-tol) (load "wil_fit-tol"))(princ);wil_fit-tol
+[_Button("치수 공차", "WIL_DIM-TOL16.bmp", "WIL_DIM-TOL16.bmp")]^c^p(if (not c:wil_dim-tol) (load "wil_dim-tol"))(princ);wil_dim-tol
+[_Button("지시선", "WIL_LEADER16.bmp", "WIL_LEADER16.bmp")]^c^p(if (not c:wil_leader) (load "wil_leader"))(princ);wil_leader
+[_Button("치수 화살표 변경", "WIL_DIM-ARROW16.bmp", "WIL_DIM-ARROW16.bmp")]^c^p(if (not c:wil_dim-arrow) (load "wil_dim-arrow"))(princ);wil_dim-arrow
+[_Flyout("Ø 삽입",WIL_ADD-PI16.BMP, WIL_ADD-PI16.BMP, _OtherIcon, WILLOW.WIL_PI)]
+[_Flyout("외각 치수 넣기",WIL_OUTSIDESIZE16.BMP, WIL_OUTSIDESIZE16.BMP, _OtherIcon, WILLOW.WIL_OUTSIDEZISE)]
+//[_Flyout("현재 날짜 넣기",WIL_TODAY16.BMP, WIL_TODAY16.BMP, _OtherIcon, WILLOW.WIL_TODAY)]
+[--]
+[_Button("문자 편집", "WIL_DDEDIT16.bmp", "WIL_DDEDIT16.bmp")]^c^p(if (not c:wil_ddedit) (load "wil_ddedit"))(princ);wil_ddedit
+[_Flyout("신속 인쇄", WIL_QUICK-PLOT16.BMP, WIL_QUICK-PLOT16.BMP, _OtherIcon, WILLOW.WIL_PLOT)]
+//[_Button("신속 인쇄", "WIL_QUICK-PLOT16.BMP", "WIL_QUICK-PLOT16.BMP")]^c^p(if (not c:wil_quick-plot) (load "wil_quick-plot"))(princ);wil_quick-plot
+[_Flyout("신속 WBLOCK, 도면 합치기",WIL_WBLOCK16.BMP, WIL_WBLOCK16.BMP, _OtherIcon, WILLOW.WIL_WBLOCK)]
+[_Button("신속 선택", "WIL_QUICK-SELECT16.BMP", "WIL_QUICK-SELECT16.BMP")]^c^p(if (not c:wil_quick-select) (load "wil_quick-select"))(princ);wil_quick-select
+[_Flyout("제자리 BLOCK 만들기",WIL_MA-BLOCK16.BMP, WIL_MA-BLOCK16.BMP, _OtherIcon, WILLOW.WIL_MA-BLOCK)]
+[_Button("숫자 증가", "WIL_INC-NUM16.BMP", "WIL_INC-NUM16.BMP")]^c^p(if (not c:wil_inc-num) (load "wil_inc-num"))(princ);wil_inc-num
+[--]
+[_Flyout("수정 유틸",WIL_LAYER-CHANGE16.BMP, WIL_LAYER-CHANGE16.BMP, _OtherIcon, WILLOW.WIL_OTHERUTIL2)]
+[--]
+[_Button("중량 계산기", "WIL_WEIGHT16.BMP", "WIL_WEIGHT16.BMP")]^c^p(if (not c:wil_weight) (load "wil_weight"))(princ);wil_weight
+[--]
+[_Button("수량 수정", "WIL_CAL-QTY16.BMP", "WIL_CAL-QTY16.BMP")]^c^p(if (not c:wil_cal-qty) (load "wil_cal-qty"))(princ);wil_cal-qty
+[_Button("Part List 작성", "WIL_PARTLIST16.BMP", "WIL_PARTLIST16.BMP")]^c^p(if (not c:wil_partlist) (load "wil_partlist"))(princ);wil_partlist
+[--]
+//[_Button("Config", "WIL_CFG16.bmp", "WIL_CFG16.bmp")]^C^Cwil_lineconfig
+[_Flyout("Config", WIL_CFG16.bmp, WIL_CFG16.bmp, _OtherIcon, WILLOW.WIL_CONFIG)]
+
+//===============================================================================================================================================================================
+//===============================================================================================================================================================================
+
+**Willow-L
+[_Toolbar("WILLOW-L", _Bottom, _Show, 0, 1, 49)]
+[_Button("볼트 & 너트", "WIL_BOLT-NUT16.bmp", "WIL_BOLT-NUT16.bmp")]^c^p(if (not c:wil_bolt-nut) (load "wil_bolt-nut"))(princ);wil_bolt-nut
+[_Button("육각 머리볼트", "WIL_HEX-B16.bmp", "WIL_HEX-B16.bmp")]^c^p(if (not c:wil_hex-b) (load "wil_hex-b"))(princ);wil_hex-b
+[_Button("육각 렌치볼트", "WIL_WRE-B16.bmp", "WIL_WRE-B16.bmp")]^c^p(if (not c:wil_wre-b) (load "wil_wre-b"))(princ);wil_wre-b
+[_Button("접시 머리볼트", "WIL_FLUSH16.bmp", "WIL_FLUSH16.bmp")]^c^p(if (not c:wil_flush) (load "wil_flush"))(princ);wil_flush
+[_Button("둥근 렌치볼트", "WIL_RH-WRE16.bmp", "WIL_RH-WRE16.bmp")]^c^p(if (not c:wil_rh-wre) (load "wil_rh-wre"))(princ);wil_rh-wre
+[_Button("아이 볼트", "WIL_EYE-B16.bmp", "WIL_EYE-B16.bmp")]^c^p(if (not c:wil_eye-b) (load "wil_eye-b"))(princ);wil_eye-b
+[_Button("육각 렌치 멈춤나사", "WIL_WRE-SETS16.bmp", "WIL_WRE-SETS16.bmp")]^c^p(if (not c:wil_wre-sets) (load "wil_wre-sets"))(princ);wil_wre-sets
+[_Button("육각 너트", "WIL_HEX-N16.bmp", "WIL_HEX-N16.bmp")]^c^p(if (not c:wil_hex-n) (load "wil_hex-n"))(princ);wil_hex-n
+[_Button("아이 너트", "WIL_EYE-N16.bmp", "WIL_EYE-N16.bmp")]^c^p(if (not c:wil_eye-n) (load "wil_eye-n"))(princ);wil_eye-n
+//[_Flyout("와셔",WIL_SFWA16.bmp, WIL_SFWA16.bmp, _OtherIcon, WILLOW.WIL_WASHER)]
+[_Button("스프링+평와셔", "WIL_SFWA16.bmp", "WIL_SFWA16.bmp")]^c^p(if (not c:wil_sfwa) (load "wil_sfwa"))(princ);wil_sfwa
+[_Button("스프링 와셔", "WIL_SP-W16.bmp", "WIL_SP-W16.bmp")]^c^p(if (not c:wil_sp-w) (load "wil_sp-w"))(princ);wil_sp-w
+[_Button("평 와셔", "WIL_FL-W16.bmp", "WIL_FL-W16.bmp")]^c^p(if (not c:wil_fl-w) (load "wil_fl-w"))(princ);wil_fl-w
+[--]
+//[_Flyout("스냅링",WIL_CT-SRS16.bmp, WIL_CT-SRS16.bmp, _OtherIcon, WILLOW.WIL_SNAPRING)]
+[_Button("C형 축용", "WIL_CT-SRS16.bmp", "WIL_CT-SRS16.bmp")]^c^p(if (not c:wil_ct-srs) (load "wil_ct-srs"))(princ);wil_ct-srs
+[_Button("C형 구멍용", "WIL_CT-SRH16.bmp", "WIL_CT-SRH16.bmp")]^c^p(if (not c:wil_ct-srh) (load "wil_ct-srh"))(princ);wil_ct-srh
+[_Button("E형 축용", "WIL_ET-SR16.bmp", "WIL_ET-SR16.bmp")]^c^p(if (not c:wil_et-sr) (load "wil_et-sr"))(princ);wil_et-sr
+[_Button("평행 핀", "WIL_PA-PIN16.bmp", "WIL_PA-PIN16.bmp")]^c^p(if (not c:wil_pa-pin) (load "wil_pa-pin"))(princ);wil_pa-pin
+[--]
+[_Button("앵글 형강", "WIL_ANGLE16.bmp", "WIL_ANGLE16.bmp")]^c^p(if (not c:wil_angle) (load "wil_angle"))(princ);wil_angle
+[_Button("채널 형강", "WIL_CHANNEL16.bmp", "WIL_CHANNEL16.bmp")]^c^p(if (not c:wil_channel) (load "wil_channel"))(princ);wil_channel
+[_Button("I 형강", "WIL_IBEAM16.bmp", "WIL_IBEAM16.bmp")]^c^p(if (not c:wil_ibeam) (load "wil_ibeam"))(princ);wil_ibeam
+[_Button("H 형강", "WIL_HBEAM16.bmp", "WIL_HBEAM16.bmp")]^c^p(if (not c:wil_hbeam) (load "wil_hbeam"))(princ);wil_hbeam
+[_Button("각 형강", "WIL_SQPP16.bmp", "WIL_SQPP16.bmp")]^c^p(if (not c:wil_sqpp) (load "wil_sqpp"))(princ);wil_sqpp
+[_Button("프로 파일", "WIL_PROFILE16.bmp", "WIL_PROFILE16.bmp")]^c^p(if (not c:wil_profile) (load "wil_profile"))(princ);wil_profile
+[--]
+//[_Flyout("베어링",WIL_B-BR16.bmp, WIL_B-BR16.bmp, _OtherIcon, WILLOW.WIL_BEARING)]
+[_Button("깊은홈 볼베어링", "WIL_B-BR16.bmp", "WIL_B-BR16.bmp")]^c^p(if (not c:wil_b-br) (load "wil_b-br"))(princ);wil_b-br
+[_Button("DU형 BUSH", "WIL_DUBUSH-DU16.BMP", "WIL_DUBUSH-DU16.BMP")]^c^p(if (not c:wil_dubush-du) (load "wil_dubush-du"))(princ);wil_dubush-du
+[_Button("DUF형 BUSH", "WIL_DUBUSH-DUF16.bmp", "WIL_DUBUSH-DUF16.bmp")]^c^p(if (not c:wil_dubush-duf) (load "wil_dubush-duf"))(princ);wil_dubush-duf
+[--]
+//[_Flyout("스프링",WIL_SPRING-C16.BMP, WIL_SPRING-C16.BMP, _OtherIcon, WILLOW.WIL_SPRING)]
+[_Button("압축 스프링", "WIL_SPRING-C16.BMP", "WIL_SPRING-C16.BMP")]^c^p(if (not c:wil_spring-c) (load "wil_spring-c"))(princ);wil_spring-c
+[_Button("인장 스프링", "WIL_SPRING-E16.bmp", "WIL_SPRING-E16.bmp")]^c^p(if (not c:wil_spring-e) (load "wil_spring-e"))(princ);wil_spring-e
+[--]
+[_Button("롤러 체인용 스프로킷", "WIL_SPROCKET16.bmp", "WIL_SPROCKET16.bmp")]^c^p(if (not c:wil_sprocket) (load "wil_sprocket"))(princ);wil_sprocket
+[--]
+[_Button("미터 탭", "WIL_ME-TAP16.bmp", "WIL_ME-TAP16.bmp")]^c^p(if (not c:wil_me-tap) (load "wil_me-tap"))(princ);wil_me-tap
+[_Button("파이프 탭", "WIL_PI-TAP16.bmp", "WIL_PI-TAP16.bmp")]^c^p(if (not c:wil_pi-tap) (load "wil_pi-tap"))(princ);wil_pi-tap
+[_Button("드릴", "WIL_DRILL16.bmp", "WIL_DRILL16.bmp")]^c^p(if (not c:wil_drill) (load "wil_drill"))(princ);wil_drill
+[_Button("카운터 보우", "WIL_CO-BORE16.bmp", "WIL_CO-BORE16.bmp")]^c^p(if (not c:wil_co-bore) (load "wil_co-bore"))(princ);wil_co-bore
+[_Button("카운터 씽킹", "WIL_CO-SINK16.bmp", "WIL_CO-SINK16.bmp")]^c^p(if (not c:wil_co-sink) (load "wil_co-sink"))(princ);wil_co-sink
+[--]
+[_Button("중심선 그리기", "WIL_CENTERLINE16.bmp", "WIL_CENTERLINE16.bmp")]^c^p(if (not c:wil_centerline) (load "wil_centerline"))(princ);wil_centerline
+[_Button("Washer & Collar", "WIL_WASHER16.bmp", "WIL_WASHER16.bmp")]^c^p(if (not c:wil_washer) (load "wil_washer"))(princ);wil_washer
+[_Button("Slot", "WIL_SLOT16.bmp", "WIL_SLOT16.bmp")]^c^p(if (not c:wil_slot) (load "wil_slot"))(princ);wil_slot
+[_Button("Shaft 절단 표시", "Wil_Shaft-ct16.bmp", "Wil_Shaft-ct16.bmp")]^c^p(if (not c:wil_shaft-ct) (load "wil_shaft-ct"))(princ);wil_shaft-ct
+[_Button("두원의 접선 그리기", "Wil_Tangent-l16.BMP", "Wil_Tangent-l16.BMP")]^c^p(if (not c:wil_tangent-l) (load "wil_tangent-l"))(princ);wil_tangent-l
+[_Button("구름형 수정 기호", "Wil_RevCloud16.BMP", "Wil_RevCloud16.BMP")]^c^p(if (not c:wil_revcloud) (load "wil_revcloud"))(princ);wil_revcloud
+[_Button("용접 표시", "Wil_WELDMARK16.BMP", "Wil_WELDMARK16.BMP")]^c^p(if (not c:wil_weldmark) (load "wil_weldmark"))(princ);wil_weldmark
+[--]
+//[_Flyout("Dimscale Box",WIL_DIMSCALEBOX16.BMP, WIL_DIMSCALEBOX16.BMP, _OtherIcon, WILLOW.WIL_DIMSCALEBOX)]
+[_Button("Dimscale Box - Form 선택", "WIL_DIMSCALEBOXA16.BMP", "WIL_DIMSCALEBOXA16.BMP")]^c^p(if (not c:wil_dimscaleboxA) (load "wil_dimscalebox"))(princ);wil_dimscaleboxA
+[_Button("Dimscale Box - 직사각형 작도", "WIL_DIMSCALEBOXB16.BMP", "WIL_DIMSCALEBOXB16.BMP")]^c^p(if (not c:wil_dimscaleboxB) (load "wil_dimscalebox"))(princ);wil_dimscaleboxB
+[_Button("Dimscale Box 설정", "WIL_DIMSCALEBOXDCL16.BMP", "WIL_DIMSCALEBOXDCL16.BMP")]^c^p(if (not c:wil_dimscaleboxcon) (load "wil_dimscalebox"))(princ);wil_dimscaleboxcon
+[_Button("선형 치수", "WIL_DIMSCALEBOX116.BMP", "WIL_DIMSCALEBOX116.BMP")]^c^p(if (not c:wdimlinear) (load "wil_dimscaleboxsc"))(princ);wdimlinear
+[_Button("정렬 치수", "WIL_DIMSCALEBOX216.BMP", "WIL_DIMSCALEBOX216.BMP")]^c^p(if (not c:wdimaligned) (load "wil_dimscaleboxsc"))(princ);wdimaligned
+[_Button("반지름 치수", "WIL_DIMSCALEBOX316.BMP", "WIL_DIMSCALEBOX316.BMP")]^c^p(if (not c:wDIMRADIUS) (load "wil_dimscaleboxsc"))(princ);wDIMRADIUS
+[_Button("지름 치수", "WIL_DIMSCALEBOX416.BMP", "WIL_DIMSCALEBOX416.BMP")]^c^p(if (not c:wDIMDIAMETER) (load "wil_dimscaleboxsc"))(princ);wDIMDIAMETER
+[_Button("각도 치수", "WIL_DIMSCALEBOX516.BMP", "WIL_DIMSCALEBOX516.BMP")]^c^p(if (not c:wDIMANGULAR) (load "wil_dimscaleboxsc"))(princ);wDIMANGULAR
+[_Button("지시선 치수", "WIL_DIMSCALEBOX616.BMP", "WIL_DIMSCALEBOX616.BMP")]^c^p(if (not c:wleader) (load "wil_dimscaleboxsc"))(princ);wleader
+[_Button("업데이트", "WIL_DIMSCALEBOX716.BMP", "WIL_DIMSCALEBOX716.BMP")]^c^p(if (not c:wupdate) (load "wil_dimscaleboxsc"))(princ);wupdate
+[--]
+[_Flyout("도면 위치 정렬",WIL_DWG-ALIGN16.BMP, WIL_DWG-ALIGN16.BMP, _OtherIcon, WILLOW.WIL_DWG-ALIGN)]
+//[_Button("도면 위치 정렬", "WIL_DWG-ALIGN16.BMP", "WIL_DWG-ALIGN16.BMP")]^c^p(if (not c:wil_dwg-align) (load "wil_dwg-align"))(princ);wil_dwg-align
+//[_Button("도면 위치 정렬 설정", "WIL_DWG-ALIGNDCL16.BMP", "WIL_DWG-ALIGNDCL16.BMP")]^c^p(if (not c:wil_dwg-aligncon) (load "wil_dwg-align"))(princ);wil_dwg-aligncon
+[--]
+[_Button("다듬질 기호", "WIL_FINISHMARK16.bmp", "WIL_FINISHMARK16.bmp")]^c^p(if (not c:wil_finishmark) (load "wil_finishmark"))(princ);wil_finishmark
+[_Button("형상 공차", "WIL_GEO-TOL16.bmp", "WIL_GEO-TOL16.bmp")]^c^p(if (not c:wil_geo-tol) (load "wil_geo-tol"))(princ);wil_geo-tol
+[_Button("끼워맞춤 공차", "WIL_FIT-TOL16.bmp", "WIL_FIT-TOL16.bmp")]^c^p(if (not c:wil_fit-tol) (load "wil_fit-tol"))(princ);wil_fit-tol
+[_Button("치수 공차", "WIL_DIM-TOL16.bmp", "WIL_DIM-TOL16.bmp")]^c^p(if (not c:wil_dim-tol) (load "wil_dim-tol"))(princ);wil_dim-tol
+[_Button("지시선", "WIL_LEADER16.bmp", "WIL_LEADER16.bmp")]^c^p(if (not c:wil_leader) (load "wil_leader"))(princ);wil_leader
+[_Button("치수 화살표 변경", "WIL_DIM-ARROW16.bmp", "WIL_DIM-ARROW16.bmp")]^c^p(if (not c:wil_dim-arrow) (load "wil_dim-arrow"))(princ);wil_dim-arrow
+[_Flyout("Ø 삽입",WIL_ADD-PI16.BMP, WIL_ADD-PI16.BMP, _OtherIcon, WILLOW.WIL_PI)]
+//[--]
+//[_Button("Ø 삽입", "WIL_ADD-PI16.BMP", "WIL_ADD-PI16.BMP")]^c^p(if (not c:wil_add-pi) (load "wil_add-pi"))(princ);wil_add-pi
+//[_Button("Ø 삭제", "WIL_DEL-PI16.BMP", "WIL_DEL-PI16.BMP")]^c^p(if (not c:wil_del-pi) (load "wil_add-pi"))(princ);wil_del-pi
+//[--]
+//[_Flyout("외각 치수 넣기",WIL_OUTSIDESIZE16.BMP, WIL_OUTSIDESIZE16.BMP, _OtherIcon, WILLOW.WIL_OUTSIDEZISE)]
+//[_Button("도면 위치 정렬", "WIL_DWG-ALIGN16.BMP", "WIL_DWG-ALIGN16.BMP")]^c^p(if (not c:wil_dwg-align) (load "wil_dwg-align"))(princ);wil_dwg-align
+//[_Button("도면 위치 정렬 설정", "WIL_DWG-ALIGNDCL16.BMP", "WIL_DWG-ALIGNDCL16.BMP")]^c^p(if (not c:wil_dwg-aligncon) (load "wil_dwg-align"))(princ);wil_dwg-aligncon
+[--]
+//[_Flyout("현재 날짜 넣기",WIL_TODAY16.BMP, WIL_TODAY16.BMP, _OtherIcon, WILLOW.WIL_TODAY)]
+[_Button("문자 편집", "WIL_DDEDIT16.bmp", "WIL_DDEDIT16.bmp")]^c^p(if (not c:wil_ddedit) (load "wil_ddedit"))(princ);wil_ddedit
+//[_Flyout("신속 인쇄", WIL_QUICK-PLOT16.BMP, WIL_QUICK-PLOT16.BMP, _OtherIcon, WILLOW.WIL_PLOT)]
+[--]
+[_Button("신속 인쇄", "WIL_QUICK-PLOT16.BMP", "WIL_QUICK-PLOT16.BMP")]^c^p(if (not c:wil_quick-plot) (load "wil_quick-plot"))(princ);wil_quick-plot
+[_Button("신속 인쇄 - PDF", "WIL_QUICK-PDFPLOT16.BMP", "WIL_QUICK-PDFPLOT16.BMP")]^c^p(if (not c:wil_quick-pdfplot) (load "wil_quick-pdfplot"))(princ);wil_quick-pdfplot
+[--]
+//[_Flyout("신속 WBLOCK, 도면 합치기",WIL_WBLOCK16.BMP, WIL_WBLOCK16.BMP, _OtherIcon, WILLOW.WIL_WBLOCK)]
+[_Button("신속 WBLOCK", "WIL_WBLOCK16.BMP", "WIL_WBLOCK16.BMP")]^c^p(if (not c:wil_wblock) (load "wil_wblock"))(princ);wil_wblock
+[_Button("도면 합치기", "WIL_DWG-COMBINE16.BMP", "WIL_DWG-COMBINE16.BMP")]^c^p(if (not c:wil_dwg-combine) (load "wil_dwg-combine"))(princ);wil_dwg-combine
+[--]
+[_Button("신속 선택", "WIL_QUICK-SELECT16.BMP", "WIL_QUICK-SELECT16.BMP")]^c^p(if (not c:wil_quick-select) (load "wil_quick-select"))(princ);wil_quick-select
+//[_Flyout("제자리 BLOCK 만들기",WIL_MA-BLOCK16.BMP, WIL_MA-BLOCK16.BMP, _OtherIcon, WILLOW.WIL_MA-BLOCK)]
+[--]
+[_Button("제자리 BLOCK 만들기 - 좌측 하단", "WIL_MA-BLOCKB16.BMP", "WIL_MA-BLOCKB16.BMP")]^c^p(if (not c:wil_ma-blockB) (load "wil_ma-block"))(princ);wil_ma-blockB
+[_Button("제자리 BLOCK 만들기 - 사용자 지정", "WIL_MA-BLOCKA16.BMP", "WIL_MA-BLOCKA16.BMP")]^c^p(if (not c:wil_ma-blockA) (load "wil_ma-block"))(princ);wil_ma-blockA
+[_Button("제자리 BLOCK 만들기 설정", "WIL_MA-BLOCKDCL16.BMP", "WIL_MA-BLOCKDCL16.BMP")]^c^p(if (not c:wil_ma-blockcon) (load "wil_ma-block"))(princ);wil_ma-blockcon
+[--]
+[_Button("숫자 증가", "WIL_INC-NUM16.BMP", "WIL_INC-NUM16.BMP")]^c^p(if (not c:wil_inc-num) (load "wil_inc-num"))(princ);wil_inc-num
+[--]
+[_Flyout("수정 유틸",WIL_LAYER-CHANGE16.BMP, WIL_LAYER-CHANGE16.BMP, _OtherIcon, WILLOW.WIL_OTHERUTIL2)]
+[--]
+[_Button("중량 계산기", "WIL_WEIGHT16.BMP", "WIL_WEIGHT16.BMP")]^c^p(if (not c:wil_weight) (load "wil_weight"))(princ);wil_weight
+[--]
+[_Button("수량 수정", "WIL_CAL-QTY16.BMP", "WIL_CAL-QTY16.BMP")]^c^p(if (not c:wil_cal-qty) (load "wil_cal-qty"))(princ);wil_cal-qty
+[_Button("Part List 작성", "WIL_PARTLIST16.BMP", "WIL_PARTLIST16.BMP")]^c^p(if (not c:wil_partlist) (load "wil_partlist"))(princ);wil_partlist
+[--]
+//[_Button("Config", "WIL_CFG16.bmp", "WIL_CFG16.bmp")]^C^Cwil_lineconfig
+//[_Flyout("Config", WIL_CFG16.bmp, WIL_CFG16.bmp, _OtherIcon, WILLOW.WIL_CONFIG)]
+[_Button("Config", "WIL_CFG16.bmp", "WIL_CFG16.bmp")]^C^Cwil_lineconfig
+[_Button("단축키 설정", "WIL_SHORTCUT16.BMP", "WIL_DWG-WIL_SHORTCUT16.BMP")]^c^p(if (not c:wil_shortcut) (load "wil_shortcut"))(princ);wil_shortcut
+[_Button("Update 이력", "WIL_HISTORY16.BMP", "WIL_DWG-WIL_HISTORY16.BMP")]^c^p(if (not c:wil_history) (load "wil_history"))(princ);wil_history
+
+//===============================================================================================================================================================================
+//===============================================================================================================================================================================
+
+**WIL_WASHER
+[_Toolbar("WIL_WASHER", _Floating, _Hide, 391, 515, 1)]
+[_Button("스프링+평와셔", "WIL_SFWA16.bmp", "WIL_SFWA16.bmp")]^c^p(if (not c:wil_sfwa) (load "wil_sfwa"))(princ);wil_sfwa
+[_Button("스프링 와셔", "WIL_SP-W16.bmp", "WIL_SP-W16.bmp")]^c^p(if (not c:wil_sp-w) (load "wil_sp-w"))(princ);wil_sp-w
+[_Button("평 와셔", "WIL_FL-W16.bmp", "WIL_FL-W16.bmp")]^c^p(if (not c:wil_fl-w) (load "wil_fl-w"))(princ);wil_fl-w
+
+**WIL_SNAPRING
+[_Toolbar("WIL_SNAPRING", _Floating, _Hide, 391, 515, 1)]
+[_Button("C형 축용", "WIL_CT-SRS16.bmp", "WIL_CT-SRS16.bmp")]^c^p(if (not c:wil_ct-srs) (load "wil_ct-srs"))(princ);wil_ct-srs
+[_Button("C형 구멍용", "WIL_CT-SRH16.bmp", "WIL_CT-SRH16.bmp")]^c^p(if (not c:wil_ct-srh) (load "wil_ct-srh"))(princ);wil_ct-srh
+[_Button("E형 축용", "WIL_ET-SR16.bmp", "WIL_ET-SR16.bmp")]^c^p(if (not c:wil_et-sr) (load "wil_et-sr"))(princ);wil_et-sr
+
+**WIL_SHAPESTEEL
+[_Toolbar("WIL_SHAPESTEEL", _Floating, _Hide, 391, 515, 1)]
+[_Button("앵글 형강", "WIL_ANGLE16.bmp", "WIL_ANGLE16.bmp")]^c^p(if (not c:wil_angle) (load "wil_angle"))(princ);wil_angle
+[_Button("채널 형강", "WIL_CHANNEL16.bmp", "WIL_CHANNEL16.bmp")]^c^p(if (not c:wil_channel) (load "wil_channel"))(princ);wil_channel
+[_Button("I 형강", "WIL_IBEAM16.bmp", "WIL_IBEAM16.bmp")]^c^p(if (not c:wil_ibeam) (load "wil_ibeam"))(princ);wil_ibeam
+[_Button("H 형강", "WIL_HBEAM16.bmp", "WIL_HBEAM16.bmp")]^c^p(if (not c:wil_hbeam) (load "wil_hbeam"))(princ);wil_hbeam
+[_Button("각 형강", "WIL_SQPP16.bmp", "WIL_SQPP16.bmp")]^c^p(if (not c:wil_sqpp) (load "wil_sqpp"))(princ);wil_sqpp
+[_Button("프로 파일", "WIL_PROFILE16.bmp", "WIL_PROFILE16.bmp")]^c^p(if (not c:wil_profile) (load "wil_profile"))(princ);wil_profile
+
+**WIL_SPRING
+[_Toolbar("WIL_SPRING", _Floating, _Hide, 391, 515, 1)]
+[_Button("압축 스프링", "WIL_SPRING-C16.BMP", "WIL_SPRING-C16.BMP")]^c^p(if (not c:wil_spring-c) (load "wil_spring-c"))(princ);wil_spring-c
+[_Button("인장 스프링", "WIL_SPRING-E16.bmp", "WIL_SPRING-E16.bmp")]^c^p(if (not c:wil_spring-e) (load "wil_spring-e"))(princ);wil_spring-e
+
+**WIL_BEARING
+[_Toolbar("WIL_BEARING", _Floating, _Hide, 391, 515, 1)]
+[_Button("깊은홈 볼베어링", "WIL_B-BR16.bmp", "WIL_B-BR16.bmp")]^c^p(if (not c:wil_b-br) (load "wil_b-br"))(princ);wil_b-br
+[_Button("DU형 BUSH", "WIL_DUBUSH-DU16.BMP", "WIL_DUBUSH-DU16.BMP")]^c^p(if (not c:wil_dubush-du) (load "wil_dubush-du"))(princ);wil_dubush-du
+[_Button("DUF형 BUSH", "WIL_DUBUSH-DUF16.bmp", "WIL_DUBUSH-DUF16.bmp")]^c^p(if (not c:wil_dubush-duf) (load "wil_dubush-duf"))(princ);wil_dubush-duf
+
+**WIL_DIMSCALEBOX
+[_Toolbar("WIL_DIMSCALEBOX", _Floating, _Hide, 391, 115, 1)]
+[_Button("Dimscale Box - Form 선택", "WIL_DIMSCALEBOXA16.BMP", "WIL_DIMSCALEBOXA16.BMP")]^c^p(if (not c:wil_dimscaleboxA) (load "wil_dimscalebox"))(princ);wil_dimscaleboxA
+[_Button("Dimscale Box - 직사각형 작도", "WIL_DIMSCALEBOXB16.BMP", "WIL_DIMSCALEBOXB16.BMP")]^c^p(if (not c:wil_dimscaleboxB) (load "wil_dimscalebox"))(princ);wil_dimscaleboxB
+[_Button("Dimscale Box 설정", "WIL_DIMSCALEBOXDCL16.BMP", "WIL_DIMSCALEBOXDCL16.BMP")]^c^p(if (not c:wil_dimscaleboxcon) (load "wil_dimscalebox"))(princ);wil_dimscaleboxcon
+[_Button("선형 치수", "WIL_DIMSCALEBOX116.BMP", "WIL_DIMSCALEBOX116.BMP")]^c^p(if (not c:wdimlinear) (load "wil_dimscaleboxsc"))(princ);wdimlinear
+[_Button("정렬 치수", "WIL_DIMSCALEBOX216.BMP", "WIL_DIMSCALEBOX216.BMP")]^c^p(if (not c:wdimaligned) (load "wil_dimscaleboxsc"))(princ);wdimaligned
+[_Button("반지름 치수", "WIL_DIMSCALEBOX316.BMP", "WIL_DIMSCALEBOX316.BMP")]^c^p(if (not c:wDIMRADIUS) (load "wil_dimscaleboxsc"))(princ);wDIMRADIUS
+[_Button("지름 치수", "WIL_DIMSCALEBOX416.BMP", "WIL_DIMSCALEBOX416.BMP")]^c^p(if (not c:wDIMDIAMETER) (load "wil_dimscaleboxsc"))(princ);wDIMDIAMETER
+[_Button("각도 치수", "WIL_DIMSCALEBOX516.BMP", "WIL_DIMSCALEBOX516.BMP")]^c^p(if (not c:wDIMANGULAR) (load "wil_dimscaleboxsc"))(princ);wDIMANGULAR
+[_Button("지시선 치수", "WIL_DIMSCALEBOX616.BMP", "WIL_DIMSCALEBOX616.BMP")]^c^p(if (not c:wleader) (load "wil_dimscaleboxsc"))(princ);wleader
+[_Button("업데이트", "WIL_DIMSCALEBOX716.BMP", "WIL_DIMSCALEBOX716.BMP")]^c^p(if (not c:wupdate) (load "wil_dimscaleboxsc"))(princ);wupdate
+
+**WIL_DWG-ALIGN
+[_Toolbar("WIL_DWG-ALIGN", _Floating, _Hide, 391, 215, 1)]
+[_Button("도면 위치 정렬", "WIL_DWG-ALIGN16.BMP", "WIL_DWG-ALIGN16.BMP")]^c^p(if (not c:wil_dwg-align) (load "wil_dwg-align"))(princ);wil_dwg-align
+[_Button("도면 위치 정렬 설정", "WIL_DWG-ALIGNDCL16.BMP", "WIL_DWG-ALIGNDCL16.BMP")]^c^p(if (not c:wil_dwg-aligncon) (load "wil_dwg-align"))(princ);wil_dwg-aligncon
+
+**WIL_OUTSIDEZISE
+[_Toolbar("WIL_OUTSIDEZISE", _Floating, _Hide, 391, 215, 1)]
+[_Button("외각 치수 넣기", "WIL_OUTSIDESIZE16.BMP", "WIL_OUTSIDESIZE16.BMP")]^c^p(if (not c:wil_outsidesize) (load "wil_outsidesize"))(princ);wil_outsidesize
+[_Button("외각 치수 넣기 설정", "WIL_OUTSIDESIZEDCL16.BMP", "WIL_OUTSIDESIZEDCL16.BMP")]^c^p(if (not c:wil_outsidesizecon) (load "wil_outsidesize"))(princ);wil_outsidesizecon
+
+**WIL_PI
+[_Toolbar("WIL_PI", _Floating, _Hide, 391, 515, 1)]
+[_Button("Ø 삽입", "WIL_ADD-PI16.BMP", "WIL_ADD-PI16.BMP")]^c^p(if (not c:wil_add-pi) (load "wil_add-pi"))(princ);wil_add-pi
+[_Button("Ø 삭제", "WIL_DEL-PI16.BMP", "WIL_DEL-PI16.BMP")]^c^p(if (not c:wil_del-pi) (load "wil_add-pi"))(princ);wil_del-pi
+
+**WIL_TODAY
+[_Toolbar("WIL_TODAY", _Floating, _Hide, 391, 315, 1)]
+[_Button("현재 날짜 변경", "WIL_TODAY16.BMP", "WIL_TODAY16.BMP")]^c^p(if (not c:wil_today) (load "wil_today"))(princ);wil_today
+[_Button("현재 날짜 변경 설정", "WIL_TODAYDCL16.BMP", "WIL_TODAYDCL16.BMP")]^c^p(if (not c:wil_todaycon) (load "wil_today"))(princ);wil_todaycon
+
+**WIL_PLOT
+[_Toolbar("WIL_PLOT", _Floating, _Hide, 391, 315, 1)]
+[_Button("신속 인쇄", "WIL_QUICK-PLOT16.BMP", "WIL_QUICK-PLOT16.BMP")]^c^p(if (not c:wil_quick-plot) (load "wil_quick-plot"))(princ);wil_quick-plot
+[_Button("신속 인쇄 - PDF", "WIL_QUICK-PDFPLOT16.BMP", "WIL_QUICK-PDFPLOT16.BMP")]^c^p(if (not c:wil_quick-pdfplot) (load "wil_quick-pdfplot"))(princ);wil_quick-pdfplot
+
+**WIL_MA-BLOCK
+[_Toolbar("WIL_MA-BLOCK", _Floating, _Hide, 391, 415, 1)]
+[_Button("제자리 BLOCK 만들기 - 좌측 하단", "WIL_MA-BLOCKB16.BMP", "WIL_MA-BLOCKB16.BMP")]^c^p(if (not c:wil_ma-blockB) (load "wil_ma-block"))(princ);wil_ma-blockB
+[_Button("제자리 BLOCK 만들기 - 사용자 지정", "WIL_MA-BLOCKA16.BMP", "WIL_MA-BLOCKA16.BMP")]^c^p(if (not c:wil_ma-blockA) (load "wil_ma-block"))(princ);wil_ma-blockA
+[_Button("제자리 BLOCK 만들기 설정", "WIL_MA-BLOCKDCL16.BMP", "WIL_MA-BLOCKDCL16.BMP")]^c^p(if (not c:wil_ma-blockcon) (load "wil_ma-block"))(princ);wil_ma-blockcon
+
+**WIL_WBLOCK
+[_Toolbar("WIL_WBLOCK", _Floating, _Hide, 391, 515, 1)]
+[_Button("신속 WBLOCK", "WIL_WBLOCK16.BMP", "WIL_WBLOCK16.BMP")]^c^p(if (not c:wil_wblock) (load "wil_wblock"))(princ);wil_wblock
+[_Button("도면 합치기", "WIL_DWG-COMBINE16.BMP", "WIL_DWG-COMBINE16.BMP")]^c^p(if (not c:wil_dwg-combine) (load "wil_dwg-combine"))(princ);wil_dwg-combine
+
+**WIL_CONFIG
+[_Toolbar("WIL_CONFIG", _Floating, _Hide, 391, 515, 1)]
+[_Button("Config", "WIL_CFG16.bmp", "WIL_CFG16.bmp")]^C^Cwil_lineconfig
+[_Button("단축키 설정", "WIL_SHORTCUT16.BMP", "WIL_DWG-WIL_SHORTCUT16.BMP")]^c^p(if (not c:wil_shortcut) (load "wil_shortcut"))(princ);wil_shortcut
+[_Button("Update 이력", "WIL_HISTORY16.BMP", "WIL_DWG-WIL_HISTORY16.BMP")]^c^p(if (not c:wil_history) (load "wil_history"))(princ);wil_history
+
+//작도
+**WIL_OTHERUTIL1
+[_Toolbar("WIL_OTHERUTIL1", _Floating, _Hide, 391, 515, 1)]
+[_Button("양단 OFFSET", "WIL_BOTHSIDE-OFFSET16.BMP", "WIL_BOTHSIDE-OFFSET16.BMP")]^c^p(if (not c:wil_BothSide-Offset) (load "wil_BothSide-Offset"))(princ);wil_BothSide-Offset
+[_Button("등간격 나누기", "WIL_EQUAL-INTERVAL16.BMP", "WIL_EQUAL-INTERVAL16.BMP")]^c^p(if (not c:wil_equal-interval) (load "wil_equal-interval"))(princ);wil_equal-interval
+[_Button("외곽 테두리 그리기", "WIL_BOUNDARY16.BMP", "WIL_BOUNDARY16.BMP")]^c^p(if (not c:wil_boundary) (load "wil_boundary"))(princ);wil_boundary
+[_Button("CrossLine 그리기 - 2점", "WIL_CROSSLINE16.BMP", "WIL_CROSSLINE16.BMP")]^c^p(if (not c:wil_crossline2p) (load "wil_crossline"))(princ);wil_crossline2p
+[_Button("CrossLine 그리기 - 선택", "WIL_CROSSLINE16.BMP", "WIL_CROSSLINE16.BMP")]^c^p(if (not c:wil_crosslineent) (load "wil_crossline"))(princ);wil_crosslineent
+[_Button("문자 복사", "WIL_TEXTCOPY16.BMP", "WIL_TEXTCOPY16.BMP")]^c^p(if (not c:wil_textcopy) (load "wil_textcopy"))(princ);wil_textcopy
+[_Button("블록 복사", "WIL_BLOCKCOPY16.BMP", "WIL_BLOCKCOPY16.BMP")]^c^p(if (not c:wil_blockcopy) (load "wil_blockcopy"))(princ);wil_blockcopy
+
+//치수
+//**WIL_OTHERUTIL2
+//[_Toolbar("WIL_OTHERUTIL2", _Floating, _Hide, 391, 515, 1)]
+//[_Button("Ø 삽입", "WIL_ADD-PI16.BMP", "WIL_ADD-PI16.BMP")]^c^p(if (not c:wil_add-pi) (load "wil_add-pi"))(princ);wil_add-pi
+//[_Button("Ø 삭제", "WIL_DEL-PI16.BMP", "WIL_DEL-PI16.BMP")]^c^p(if (not c:wil_del-pi) (load "wil_add-pi"))(princ);wil_del-pi
+
+//수정
+**WIL_OTHERUTIL2
+[_Toolbar("WIL_OTHERUTIL2", _Floating, _Hide, 391, 515, 1)]
+[_Button("Layer 변경", "WIL_LAYER-CHANGE16.BMP", "WIL_LAYER-CHANGE16.BMP")]^c^p(if (not c:wil_layer-change) (load "wil_layer-change"))(princ);wil_layer-change
+[_Button("색상 변경", "WIL_COLOR-CHANGE16.BMP", "WIL_COLOR-CHANGE16.BMP")]^c^p(if (not c:wil_color-change) (load "wil_color-change"))(princ);wil_color-change
+[_Button("Z축 0값 만들기", "WIL_3D2D16.BMP", "WIL_3D2D16.BMP")]^c^p(if (not c:wil_3d2d) (load "wil_3d2d"))(princ);wil_3d2d
+[_Button("칫수만 삭제", "WIL_DIM-ERASE16.BMP", "WIL_DIM-ERASE16.BMP")]^c^p(if (not c:wil_dim-erase) (load "wil_dim-erase"))(princ);wil_dim-erase
+[_Button("Block명 변경", "WIL_RENAMEBLOCK16.BMP", "WIL_RENAMEBLOCK16.BMP")]^c^p(if (not c:wil_renameblock) (load "wil_renameblock"))(princ);wil_renameblock
+[_Button("배열 복사", "WIL_ARRAYCOPY16.BMP", "WIL_ARRAYCOPY16.BMP")]^c^p(if (not c:wil_arraycopy) (load "wil_arraycopy"))(princ);wil_arraycopy
+[_Button("Circle 크기 변경", "WIL_CIRCLECHANGE16.BMP", "WIL_CIRCLECHANGE16.BMP")]^c^p(if (not c:wil_circlechange) (load "wil_circlechange"))(princ);wil_circlechange
+
+//기타
+**WIL_OTHERUTIL3
+[_Toolbar("WIL_OTHERUTIL2", _Floating, _Hide, 391, 515, 1)]
+[_Button("중량 계산기", "WIL_WEIGHT16.BMP", "WIL_WEIGHT16.BMP")]^c^p(if (not c:wil_weight) (load "wil_weight"))(princ);wil_weight

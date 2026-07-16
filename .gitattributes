@@ -1,0 +1,22 @@
+* text=auto
+
+# AutoCAD and Willow compiled/binary assets
+*.vlx binary
+*.fas binary
+*.slb binary
+*.bmp binary
+*.mnr binary
+*.cuix binary
+*.db binary
+
+# Source and configuration files
+*.lsp text
+*.dcl text
+*.ps1 text
+*.cmd text
+*.mnu text
+*.mnl text
+*.cui text
+*.cfg text
+*.dat text
+*.md text

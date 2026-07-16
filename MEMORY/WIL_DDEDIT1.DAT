@@ -1,0 +1,25 @@
+%%u1. 대변 육각봉 사용요.
+%%u1. 수량 2EA중 1EA는 대칭가공요.
+%%u1. 수량 2EA중 1EA는 ( )치수로 가공요.
+%%u2. MISUMI 구입후 추가 가공요.
+좌,우 대칭 가공요.
+2-%%c Pin Hole Dp 5(Reamer 가공)
+※ 기계 가공면 국방색 하도 Paint 후 상도 분체 작업할 것.
+
+SECTION A-A'
+DETAIL A
+"연마 Recess"
+ASSEMBLY DRAWING
+FRONT VIEW ASSEMBLY DRAWING
+PLAN VIEW ASSEMBLY DRAWING
+DRIVING PART ASSEMBLY DRAWING
+CAM DIAGRAM
+Knuring"pitch=1"
+대 칭 선
+필히 가공
+%%216, %%248
+\A1;%%c10{\H0.6x;\S+0.05^+0.01;} REAMER
+\A1;%%c10{\H0.6x;%%p0.01}
+\A1;%%c10{\H0.6x;\S+0.03 ^+0.01;}
+{\fBatangChe|b0|i0|c129|p17;류 범}
+AB\PCD

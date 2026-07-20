@@ -1,0 +1,126 @@
+OPEN "C:\WILLOW\스프링 참고 도면\12-12-11 검사 NG 배출 UNIT(Z20990-2D-C4020-000).dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\13-08-31 COLLECTOR 반전부 개선 부품도.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\13-11-12 Cap Assy 조립공정 CT부 정리도면.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\13-12-12 OSD Align Unit 개선.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\14-01-23 COLLECTOR 조립공정 제품감지센서 추가 도면.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\160510_[Toptec]T-Press MC_Layout Concept_V1.0.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\AE DE JF OBC 조립라인 LAYOUT 150407.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\AE DE JF OBC 조립라인 LAYOUT 150411.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\BarCord 150122.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\BPA Pallet 제작도면-120729.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\Cap Ass'y 보완건.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\Collecotor Welding Chuck.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\CONNECTOR PIN 검사 조립도-20150202.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\DAP15001 BSA 채번 Sample.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\DRUP CAM.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\N.G Conveyor 참고도면 150306.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\R-MDPS ECU 조립라인 Lay-Out 160204.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\Solder Pallet 참고 도면 송부건 150302.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\UPPER COVER LOADER UNIT SENSOR 추가 참고 도면.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\y 보완 140127 _4_1_1_0040.DWG"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\Z10680-2D-T11700-036.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\강소 OBC 조립라인 LAYOUT 160204.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\단자저항검사.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\전 LINE NG배출 CV&LOADER.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+OPEN "C:\WILLOW\스프링 참고 도면\톱텍_폴딩부 보완 Concept 도면 송부(ALIGN부&VAC추가)_131024.dwg"
+(LOAD "WIL_QUICK-PDFPLOT")
+(wil_quick-single-pdfplot "ANSI A (11.00 x 8.50 인치)" "acad.ctb" "F" 1 "C:\Users\o\Documents\")
+CLOSE
+Y
+

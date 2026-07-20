@@ -1,0 +1,6 @@
+OPEN "U:\진행PJT\2020년\04. L&H\01. 자동 성형기\02. 도면\Lay-out_김경봉.V6.dwg"
+(LOAD "WIL_QUICK-PLOT")
+(wil_quick-single-plot "Samsung SCX-8123 8128 Series" "A3" "monochrome.ctb" "F" 1 1 "1" 1 "0" 1)
+CLOSE
+Y
+

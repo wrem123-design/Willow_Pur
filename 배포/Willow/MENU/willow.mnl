@@ -1,0 +1,5 @@
+;;; Reload Willow Free for each document opened with the Willow CUIX.
+(if (findfile "WILLOW_FREE.LSP")
+  (load "WILLOW_FREE.LSP")
+)
+(princ)

@@ -1,0 +1,11 @@
+OPEN "C:\Users\hp\Desktop\0621\SZZ16009-TB100-811-C(진성).dwg"
+(LOAD "WIL_INC-NUM")
+(wil_single-inc-num 1 1 "2017. 07. 04")
+CLOSE
+N
+OPEN "C:\Users\hp\Desktop\0621\SZZ16009-TB100-813-C(진성).dwg"
+(LOAD "WIL_INC-NUM")
+(wil_single-inc-num 1 1 "2017. 07. 04")
+CLOSE
+N
+

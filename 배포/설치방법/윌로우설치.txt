@@ -1,7 +1,25 @@
-폴더 복사하에 아래 경로에 넣고
-C:\WILLOW
+Willow Free 설치 방법
 
-install-free.cmd 실행후 완료되면 종료후 CAD 실행
+1. 배포.zip을 원하는 위치에 완전히 압축 해제합니다.
+2. 압축을 푼 Willow 폴더에서 install-free.cmd를 실행합니다.
+3. Windows 관리자 권한 요청이 나오면 승인합니다.
+4. 검은 설치 창에 Installation completed가 표시될 때까지 기다립니다.
+5. 실행 중인 AutoCAD를 모두 닫고 다시 실행합니다.
+6. 명령창에 WILLOW_FREE_STATUS를 입력합니다.
 
-첨부 사진 보고 appload와 옵션 폴더 지정 다 되어있는지 확인후 안되어있으면 추가후
-CAD 재실행
+정상 결과
+- OpenDCL: loaded
+- License check: disabled (free)
+
+설치 프로그램이 자동으로 설정하는 항목
+- C:\WILLOW와 BMP, LSP, MEMORY, MENU, SLB 지원 파일 검색 경로
+- 위 Willow 폴더들과 OpenDCL의 신뢰할 수 있는 위치
+- APPLOAD 시작하기 세트의 C:\WILLOW\WILLOW_FREE.LSP
+
+참고
+- WILLOW_FREE.LSP가 WIL_LICENSE_FREE.LSP, WIL_SHORTCUT_FREE.LSP,
+  WIL_HISTORY.VLX, WIL_INSTALL.VLX, WIL_LINECONFIG.VLX와 OpenDCL을 자동으로 불러옵니다.
+- WIL_CO-BORE.VLX와 WIL_CO-SINK.VLX 같은 기능 모듈은 해당 기능을 처음 실행할 때 불러옵니다.
+- AutoCAD를 한 번도 실행하지 않은 PC에서는 AutoCAD를 한 번 실행하고 종료한 다음
+  install-free.cmd를 다시 실행하십시오.
+- 첨부 이미지는 자동 설정 결과를 확인하는 문제 해결용 참고자료입니다.

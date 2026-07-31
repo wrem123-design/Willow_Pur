@@ -25,9 +25,15 @@ Willow Free는 컴퓨터 MAC 주소나 기존 라이선스 파일 없이 설치�
 - 기존 MAC/라이선스 파일은 삭제하지 않고 `_legacy-license-backup` 폴더로 옮깁니다.
 - 오류를 발생시키던 구형 시작 모듈은 `_legacy-module-backup` 폴더로 옮깁니다.
 - AutoCAD 시작 항목을 `WILLOW_FREE.LSP` 하나로 정리합니다.
+- AutoCAD 지원 파일 검색 경로와 신뢰할 수 있는 위치에 Willow 폴더를 등록합니다.
+- 신뢰할 수 있는 위치에 설치된 OpenDCL Runtime 폴더를 등록합니다.
+- `WILLOW_FREE.LSP`가 OpenDCL과 필수 초기화 모듈을 순서대로 불러옵니다.
 - 기존 AutoCAD 지원 경로와 시작 항목은 보존하고 Willow 경로만 추가·교체합니다.
-- 변경 전 AutoCAD 프로필 값은 `_install-backups`에 JSON으로 백업합니다.
+- 변경 전 AutoCAD 프로필 값은 `%LOCALAPPDATA%\WillowFree\install-backups`에 JSON으로 백업합니다.
 - 필요한 경우 공식 OpenDCL Runtime을 내려받아 해시와 전자서명을 확인한 뒤 설치합니다.
+
+일반 사용자 계정에서 설치할 때에는 관리자 권한이 필요한 파일 설치만 별도 단계로 실행하고,
+AutoCAD 사용자 설정은 설치를 시작한 실제 Windows 계정에 기록합니다.
 
 설치 전 변경 내용을 확인하려면 PowerShell에서 다음 명령을 사용할 수 있습니다.
 

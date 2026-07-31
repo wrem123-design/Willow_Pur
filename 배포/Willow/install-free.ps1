@@ -2,7 +2,8 @@
 param(
     [string]$InstallPath = 'C:\WILLOW',
     [switch]$DryRun,
-    [switch]$SkipOpenDCL
+    [switch]$SkipOpenDCL,
+    [switch]$ElevatedPhase
 )
 
 Set-StrictMode -Version Latest
@@ -27,16 +28,6 @@ function Test-Administrator {
     $identity = [Security.Principal.WindowsIdentity]::GetCurrent()
     $principal = New-Object Security.Principal.WindowsPrincipal($identity)
     return $principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
-}
-
-if (-not $DryRun -and -not (Test-Administrator)) {
-    Write-Step 'Administrator permission is required. Requesting elevation...'
-    $arguments = '-NoProfile -ExecutionPolicy Bypass -File "{0}" -InstallPath "{1}"' -f $PSCommandPath, $InstallPath
-    if ($SkipOpenDCL) {
-        $arguments += ' -SkipOpenDCL'
-    }
-    $process = Start-Process -FilePath 'powershell.exe' -ArgumentList $arguments -Verb RunAs -Wait -PassThru
-    exit $process.ExitCode
 }
 
 function Ensure-Directory {
@@ -331,6 +322,59 @@ function Merge-PathList {
     return ($items -join ';')
 }
 
+function Get-OpenDCLSearchPaths {
+    $paths = New-Object System.Collections.Generic.List[string]
+    $knownPaths = New-Object System.Collections.Generic.HashSet[string] ([StringComparer]::OrdinalIgnoreCase)
+
+    $commonProgramFilesX86 = [Environment]::GetEnvironmentVariable('CommonProgramFiles(x86)')
+    if ([string]::IsNullOrWhiteSpace($commonProgramFilesX86)) {
+        $programFilesX86 = [Environment]::GetFolderPath([Environment+SpecialFolder]::ProgramFilesX86)
+        if (-not [string]::IsNullOrWhiteSpace($programFilesX86)) {
+            $commonProgramFilesX86 = Join-Path $programFilesX86 'Common Files'
+        }
+    }
+    if (-not [string]::IsNullOrWhiteSpace($commonProgramFilesX86)) {
+        $defaultPath = Join-Path $commonProgramFilesX86 'OpenDCL'
+        if ((Test-Path -LiteralPath $defaultPath -PathType Container) -and $knownPaths.Add($defaultPath)) {
+            $paths.Add($defaultPath)
+        }
+    }
+
+    $autoCadRoots = @(
+        'HKLM:\SOFTWARE\Autodesk\AutoCAD',
+        'HKLM:\SOFTWARE\WOW6432Node\Autodesk\AutoCAD'
+    )
+    foreach ($autoCadRoot in $autoCadRoots) {
+        if (-not (Test-Path -LiteralPath $autoCadRoot)) {
+            continue
+        }
+        foreach ($release in Get-ChildItem -LiteralPath $autoCadRoot -ErrorAction SilentlyContinue) {
+            if ($release.PSChildName -notlike 'R*') {
+                continue
+            }
+            foreach ($product in Get-ChildItem -LiteralPath $release.PSPath -ErrorAction SilentlyContinue) {
+                if ($product.PSChildName -notlike 'ACAD-*') {
+                    continue
+                }
+                $openDclKey = Join-Path $product.PSPath 'Applications\OpenDCL'
+                $loader = Get-RegistryValueSafe -Path $openDclKey -Name 'Loader'
+                if ([string]::IsNullOrWhiteSpace($loader)) {
+                    continue
+                }
+                $loaderDirectory = Split-Path -Parent $loader
+                if (
+                    -not [string]::IsNullOrWhiteSpace($loaderDirectory) -and
+                    (Test-Path -LiteralPath $loaderDirectory -PathType Container) -and
+                    $knownPaths.Add($loaderDirectory)
+                ) {
+                    $paths.Add($loaderDirectory)
+                }
+            }
+        }
+    }
+    return @($paths)
+}
+
 function Ensure-RegistryKey {
     param([string]$Path)
     if (Test-Path -LiteralPath $Path) {
@@ -371,6 +415,17 @@ function Configure-AutoCADProfiles {
         (Join-Path $InstallPath 'MENU'),
         (Join-Path $InstallPath 'SLB')
     )
+    $trustedPaths = @($supportPaths)
+    $openDclPaths = @(Get-OpenDCLSearchPaths)
+    if ($openDclPaths.Count -gt 0) {
+        $trustedPaths += $openDclPaths
+        foreach ($openDclPath in $openDclPaths) {
+            Write-Step ('OpenDCL trusted path: {0}' -f $openDclPath)
+        }
+    }
+    else {
+        Write-Warning 'OpenDCL runtime folder was not found. Willow paths will still be configured.'
+    }
     $willowStartupNames = @(
         'WILLOW.VLX',
         'WIL_HISTORY.VLX',
@@ -401,7 +456,8 @@ function Configure-AutoCADProfiles {
     )
 
     if (-not $DryRun) {
-        $backupDirectory = Join-Path $InstallPath '_install-backups'
+        $backupRoot = Join-Path ([Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData)) 'WillowFree'
+        $backupDirectory = Join-Path $backupRoot 'install-backups'
         Ensure-Directory $backupDirectory
         $backupPath = Join-Path $backupDirectory ('install-backup-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.json')
         [pscustomobject]@{
@@ -414,7 +470,7 @@ function Configure-AutoCADProfiles {
 
     foreach ($state in $states) {
         $newAcad = Merge-PathList -CurrentValue $state.ACAD -RequiredPaths $supportPaths
-        $newTrusted = Merge-PathList -CurrentValue $state.TRUSTEDPATHS -RequiredPaths $supportPaths
+        $newTrusted = Merge-PathList -CurrentValue $state.TRUSTEDPATHS -RequiredPaths $trustedPaths
         Set-RegistryValue -Path $state.GeneralKey -Name 'ACAD' -Value $newAcad -Type ExpandString
         Set-RegistryValue -Path $state.VariablesKey -Name 'TRUSTEDPATHS' -Value $newTrusted -Type String
 
@@ -463,14 +519,40 @@ try {
         Write-Step 'Dry-run mode: no files or registry values will be changed.'
     }
 
+    if (-not $DryRun -and -not $ElevatedPhase -and -not (Test-Administrator)) {
+        Write-Step 'Administrator permission is required for the program files and OpenDCL.'
+        Write-Step 'Requesting elevation for the machine installation phase...'
+        $arguments = '-NoProfile -ExecutionPolicy Bypass -File "{0}" -InstallPath "{1}" -ElevatedPhase' -f $PSCommandPath, $InstallPath
+        if ($SkipOpenDCL) {
+            $arguments += ' -SkipOpenDCL'
+        }
+        $process = Start-Process -FilePath 'powershell.exe' -ArgumentList $arguments -Verb RunAs -Wait -PassThru
+        if ($process.ExitCode -ne 0) {
+            throw "Elevated installation failed with exit code $($process.ExitCode)."
+        }
+
+        Write-Step 'Configuring AutoCAD for the Windows user who started the installer...'
+        Configure-AutoCADProfiles
+        Write-Step 'Installation completed.'
+        Write-Host 'Close every AutoCAD window, start AutoCAD again, and run WILLOW_FREE_STATUS.'
+        exit 0
+    }
+
     Install-WillowFiles
     Backup-LegacyLicenseFiles
     Backup-LegacyBootstrapFiles
     Install-OpenDCLRuntime
-    Configure-AutoCADProfiles
+    if (-not $ElevatedPhase) {
+        Configure-AutoCADProfiles
+    }
 
-    Write-Step 'Installation completed.'
-    Write-Host 'Close every AutoCAD window, start AutoCAD again, and run WILLOW_FREE_STATUS.'
+    if ($ElevatedPhase) {
+        Write-Step 'Machine installation phase completed.'
+    }
+    else {
+        Write-Step 'Installation completed.'
+        Write-Host 'Close every AutoCAD window, start AutoCAD again, and run WILLOW_FREE_STATUS.'
+    }
     exit 0
 }
 catch {

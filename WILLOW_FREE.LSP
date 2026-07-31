@@ -59,7 +59,7 @@
   loaded
 )
 
-(defun willow-free--ensure-opendcl (/ registry-key loader result)
+(defun willow-free--ensure-opendcl (/ registry-key loader result major-version loader-name common-files-x86 candidate)
   (cond
     ((willow-free--opendcl-loaded-p)
       T
@@ -73,6 +73,36 @@
         )
       )
       (setq loader (vl-registry-read registry-key "Loader"))
+      ;; Some OpenDCL installers do not create the demand-load registry key
+      ;; until a matching AutoCAD product has been started. The installer adds
+      ;; the runtime folder to AutoCAD's trusted paths, so findfile is a safe
+      ;; fallback for AutoCAD 2025/2026 and later matching major versions.
+      (if (not loader)
+        (progn
+          (setq major-version (substr (getvar "ACADVER") 1 2))
+          (setq loader-name
+            (strcat "OpenDCL.x64." major-version ".arx")
+          )
+          (setq loader (findfile loader-name))
+          ;; TRUSTEDPATHS permits loading but does not make findfile search the
+          ;; OpenDCL runtime folder. Resolve its standard install path directly.
+          (if (not loader)
+            (progn
+              (setq common-files-x86 (getenv "CommonProgramFiles(x86)"))
+              (if common-files-x86
+                (progn
+                  (setq candidate
+                    (strcat common-files-x86 "\\OpenDCL\\" loader-name)
+                  )
+                  (if (findfile candidate)
+                    (setq loader candidate)
+                  )
+                )
+              )
+            )
+          )
+        )
+      )
       (if loader
         (progn
           (setq result (vl-catch-all-apply 'arxload (list loader)))
@@ -154,6 +184,12 @@
 (defun C:WILLOW_FREE_STATUS ()
   (princ "\nWillow Free: loaded")
   (princ (strcat "\nInstall path: " (willow-free--root)))
+  (princ
+    (strcat
+      "\nOpenDCL: "
+      (if (willow-free--opendcl-loaded-p) "loaded" "not loaded")
+    )
+  )
   (WILLICENSECHECK)
   (princ
     (strcat
@@ -178,6 +214,12 @@
   (progn
 ;; Define the compatibility contract before any protected module is loaded.
 (willow-free--load "WIL_LICENSE_FREE.LSP")
+(setq WILLOW_FREE_OPENDCL_LOADED (willow-free--ensure-opendcl))
+(if (not WILLOW_FREE_OPENDCL_LOADED)
+  (princ
+    "\n[Willow Free] OpenDCL was not loaded. Dialog-based legacy commands may not work."
+  )
+)
 (willow-free--load "WIL_SHORTCUT_FREE.LSP")
 
 ;; Load only root commands needed at startup. Menu functions stay lazy-loaded.
